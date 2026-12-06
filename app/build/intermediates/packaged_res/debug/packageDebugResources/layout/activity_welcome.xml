@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_gravity="top|start" android:src="@drawable/bg_top_curve"
+        android:importantForAccessibility="no"/>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:gravity="center_horizontal" android:paddingHorizontal="24dp">
+
+        <ImageView android:layout_width="150dp" android:layout_height="150dp" android:layout_marginTop="48dp"
+            android:src="@drawable/logo" android:contentDescription="Logo PACU"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/tagline" android:textColor="@color/pacu_text_secondary" android:textSize="13sp"/>
+
+        <ImageView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+            android:layout_marginVertical="16dp" android:src="@drawable/runner_placeholder"
+            android:scaleType="fitCenter" android:contentDescription="@null"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Mulai Lari Bersama PACU" android:textColor="@color/pacu_navy" android:textSize="22sp" android:textStyle="bold"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp"
+            android:gravity="center" android:text="Buat akun baru atau masuk untuk\nmelacak aktivitas, jarak, dan progres larimu."
+            android:textColor="@color/pacu_text_secondary" android:textSize="14sp"/>
+
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnRegister"
+            style="@style/Widget.PACU.Button" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="24dp" android:text="Daftar"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnLogin"
+            style="@style/Widget.PACU.Button.Outline" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="10dp" android:layout_marginBottom="24dp" android:text="Masuk"/>
+    </LinearLayout>
+</FrameLayout>

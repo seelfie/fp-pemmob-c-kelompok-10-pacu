@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pacu_navy">#0B2545</color>
+    <color name="pacu_navy_2">#13315C</color>
+    <color name="pacu_yellow">#FCCA46</color>
+    <color name="pacu_bg">#F4FAFF</color>
+    <color name="pacu_grey">#E0E0E0</color>
+    <color name="pacu_text_secondary">#5C6B7F</color>
+    <color name="pacu_error">#D32F2F</color>
+    <color name="white">#FFFFFF</color>
+</resources>

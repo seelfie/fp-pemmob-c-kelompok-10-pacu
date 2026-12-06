@@ -1,0 +1,98 @@
+[
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-mergeDebugResources-50:\\layout\\row_setting.xml",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-53:\\layout\\row_setting.xml"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-mergeDebugResources-50:\\layout\\item_place_suggestion.xml",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-53:\\layout\\item_place_suggestion.xml"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-mergeDebugResources-50:\\layout\\mock_history.xml",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-53:\\layout\\mock_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-mergeDebugResources-50:\\layout\\activity_register.xml",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-53:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-mergeDebugResources-50:\\layout\\activity_run.xml",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-53:\\layout\\activity_run.xml"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-mergeDebugResources-50:\\layout\\activity_save_run.xml",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-53:\\layout\\activity_save_run.xml"
+    },
+    {
+        "merged": "com.example.pacu.app-mergeDebugResources-50:/layout/activity_route_select.xml",
+        "source": "com.example.pacu.app-main-53:/layout/activity_route_select.xml"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-mergeDebugResources-50:\\layout\\activity_welcome.xml",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-53:\\layout\\activity_welcome.xml"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-mergeDebugResources-50:\\layout\\activity_route_select.xml",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-53:\\layout\\activity_route_select.xml"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-mergeDebugResources-50:\\layout\\activity_forgot_password.xml",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-53:\\layout\\activity_forgot_password.xml"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-mergeDebugResources-50:\\layout\\activity_terms.xml",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-53:\\layout\\activity_terms.xml"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-mergeDebugResources-50:\\layout\\mock_stats.xml",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-53:\\layout\\mock_stats.xml"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-mergeDebugResources-50:\\layout\\activity_run_detail.xml",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-53:\\layout\\activity_run_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-mergeDebugResources-50:\\layout\\item_run.xml",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-53:\\layout\\item_run.xml"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-mergeDebugResources-50:\\layout\\fragment_profile.xml",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-53:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-mergeDebugResources-50:\\layout\\mock_dashboard.xml",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-53:\\layout\\mock_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-mergeDebugResources-50:\\layout\\activity_edit_profile.xml",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-53:\\layout\\activity_edit_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-mergeDebugResources-50:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-53:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-mergeDebugResources-50:\\layout\\fragment_run.xml",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-53:\\layout\\fragment_run.xml"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-mergeDebugResources-50:\\layout\\activity_onboarding.xml",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-53:\\layout\\activity_onboarding.xml"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-mergeDebugResources-50:\\layout\\activity_login.xml",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-53:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-mergeDebugResources-50:\\layout\\mock_map.xml",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-53:\\layout\\mock_map.xml"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-mergeDebugResources-50:\\layout\\activity_crop_avatar.xml",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-53:\\layout\\activity_crop_avatar.xml"
+    },
+    {
+        "merged": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-mergeDebugResources-50:\\layout\\item_onboarding.xml",
+        "source": "C:\\Users\\lenovo\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-53:\\layout\\item_onboarding.xml"
+    }
+]

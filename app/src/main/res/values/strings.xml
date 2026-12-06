@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PACU</string>
+    <string name="tagline">Teman lari andalanmu</string>
+
+    <string-array name="onb_titles">
+        <item>Statistik Lari</item>
+        <item>Hitung Jarak</item>
+        <item>Dashboard Ringkas</item>
+        <item>Simpan Aktivitas</item>
+    </string-array>
+    <string-array name="onb_descs">
+        <item>Pantau pace, durasi, kalori, dan progres larimu dengan tampilan yang ringkas dan mudah dipahami.</item>
+        <item>Lacak jarak dan rute larimu secara real-time dengan GPS yang akurat.</item>
+        <item>Lihat ringkasan target, progres mingguan, dan performa lari dalam satu dashboard yang mudah dipahami.</item>
+        <item>Semua riwayat lari tersimpan rapi sehingga kamu bisa melihat kembali aktivitas dan progresmu kapan saja.</item>
+    </string-array>
+
+    <string-array name="terms_titles">
+        <item>1. Penerimaan Ketentuan</item>
+        <item>2. Akun Pengguna</item>
+        <item>3. Data Lokasi dan Sensor</item>
+        <item>4. Kesehatan dan Keselamatan</item>
+        <item>5. Konten Aktivitas</item>
+        <item>6. Privasi dan Data Pribadi</item>
+        <item>7. Rekomendasi AI</item>
+        <item>8. Penghapusan Akun</item>
+        <item>9. Perubahan Ketentuan</item>
+    </string-array>
+    <string-array name="terms_bodies">
+        <item>Dengan membuat akun atau menggunakan PACU, kamu menyatakan telah membaca, memahami, dan menyetujui seluruh syarat dan ketentuan ini. Jika kamu tidak setuju, mohon jangan menggunakan aplikasi.</item>
+        <item>Kamu wajib memberikan email yang aktif dan menjaga kerahasiaan password. Kamu bertanggung jawab atas seluruh aktivitas yang terjadi pada akunmu. Username harus sopan, tidak menyamar sebagai orang lain, dan tidak melanggar hak pihak lain.</item>
+        <item>PACU memakai GPS, akselerometer, sensor kedekatan (proximity), dan penghitung langkah untuk merekam rute, jarak, pace, kalori, dan langkahmu. Lokasi hanya direkam ketika kamu memulai sesi lari dan notifikasi \"PACU sedang merekam\" tampil. Kamu dapat mencabut izin lokasi kapan saja lewat pengaturan perangkat, namun fitur lari tidak dapat digunakan tanpa izin tersebut.</item>
+        <item>Estimasi kalori, pace, dan rekomendasi latihan bersifat perkiraan dan bukan saran medis. Konsultasikan kondisi kesehatanmu dengan tenaga kesehatan sebelum berolahraga intensif. Selalu perhatikan lalu lintas dan lingkungan sekitar saat berlari. PACU tidak bertanggung jawab atas cedera atau kecelakaan yang terjadi selama kamu berlari.</item>
+        <item>Judul, catatan, foto, dan video yang kamu tambahkan tetap menjadi milikmu. Kamu menjamin konten tersebut tidak melanggar hukum, hak cipta, maupun privasi orang lain. Konten yang menyinggung atau melanggar aturan dapat dihapus.</item>
+        <item>Kami mengumpulkan email, username, berat badan, serta data aktivitas lari yang kamu simpan untuk menjalankan fitur aplikasi. Password dikelola oleh layanan autentikasi dan tidak dapat dilihat oleh pengembang. Data tidak dijual kepada pihak ketiga. Berat badanmu hanya dipakai untuk menghitung kalori.</item>
+        <item>Fitur rekomendasi dan tantangan harian dapat memakai kecerdasan buatan. Ringkasan data larimu dikirim ke layanan AI untuk menyusun saran. Hasilnya adalah masukan umum, bukan jaminan hasil latihan.</item>
+        <item>Kamu dapat menghapus akun kapan saja melalui menu Edit Profil dengan memasukkan password. Penghapusan bersifat permanen: profil, riwayat, dan preferensi akan dihapus dan tidak dapat dipulihkan.</item>
+        <item>Ketentuan ini dapat diperbarui sewaktu-waktu. Perubahan penting akan diinformasikan di dalam aplikasi. Dengan tetap menggunakan PACU setelah perubahan, kamu dianggap menyetujui ketentuan terbaru.</item>
+    </string-array>
+</resources>

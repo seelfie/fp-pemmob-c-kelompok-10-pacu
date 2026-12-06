@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Tx" />
+    <style name="Tx.Title"><item name="android:textColor">@color/pacu_navy</item><item name="android:textSize">20sp</item><item name="android:textStyle">bold</item></style>
+    <style name="Tx.Body"><item name="android:textColor">@color/pacu_text_secondary</item><item name="android:textSize">13sp</item></style>
+    <style name="Tx.Value"><item name="android:textColor">@color/pacu_navy</item><item name="android:textSize">18sp</item><item name="android:textStyle">bold</item></style>
+    <style name="Circle"><item name="cornerFamily">rounded</item><item name="cornerSize">50%</item></style>
+</resources>

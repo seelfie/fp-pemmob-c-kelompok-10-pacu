@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent">
+    <androidx.fragment.app.FragmentContainerView android:id="@+id/map" android:layout_width="match_parent" android:layout_height="match_parent" android:name="com.google.android.gms.maps.SupportMapFragment"/>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_gravity="top"
+        android:layout_marginTop="44dp" android:layout_marginHorizontal="16dp"
+        android:background="@drawable/bg_card_round" android:padding="10dp" android:orientation="horizontal" android:gravity="center_vertical">
+        <ImageView android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/ic_location_pin"
+            app:tint="@color/pacu_navy" android:contentDescription="@null"/>
+        <TextView android:id="@+id/tvLocation" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:layout_marginStart="8dp" android:text="Mencari lokasi..." android:textColor="@color/pacu_navy" android:textSize="13sp" android:textStyle="bold"/>
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="end|center_vertical"
+        android:layout_marginEnd="12dp" android:orientation="vertical">
+        <ImageButton android:id="@+id/btnLayers" android:layout_width="44dp" android:layout_height="44dp" android:src="@drawable/ic_layers" app:tint="@color/white" android:background="@drawable/bg_btn_dark" android:contentDescription="Tipe peta"/>
+        <TextView android:id="@+id/btn3d" android:layout_width="44dp" android:layout_height="44dp" android:layout_marginVertical="8dp" android:gravity="center" android:text="3D" android:textColor="@color/white" android:textStyle="bold" android:background="@drawable/bg_btn_dark"/>
+        <ImageButton android:id="@+id/btnMyLoc" android:layout_width="44dp" android:layout_height="44dp" android:src="@drawable/ic_my_location" app:tint="@color/white" android:background="@drawable/bg_btn_dark" android:contentDescription="Lokasiku"/>
+    </LinearLayout>
+
+    <com.google.android.material.button.MaterialButton android:id="@+id/btnStart" style="@style/Widget.PACU.Button.Yellow" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_gravity="bottom" android:layout_margin="24dp" android:text="Start Run"
+        app:icon="@drawable/ic_arrow_forward" app:iconGravity="textEnd" app:iconTint="@color/pacu_navy" app:iconPadding="8dp"/>
+
+    <FrameLayout android:id="@+id/panelWrap" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_gravity="bottom" android:visibility="gone">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_panel_run" android:padding="20dp" android:gravity="center_horizontal">
+            <TextView android:id="@+id/tvDuration" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:paddingHorizontal="12dp" android:text="00:00" android:textColor="@color/white" android:textSize="48sp" android:textStyle="bold"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Total Duration" android:textColor="#B0BED0" android:textSize="12sp"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="14dp">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+                    <TextView android:id="@+id/tvDist" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0,00" android:textColor="@color/white" android:textSize="20sp" android:textStyle="bold"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Jarak (km)" android:textColor="#B0BED0" android:textSize="11sp"/>
+                </LinearLayout>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+                    <TextView android:id="@+id/tvCal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:textColor="@color/white" android:textSize="20sp" android:textStyle="bold"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Kalori (kkal)" android:textColor="#B0BED0" android:textSize="11sp"/>
+                </LinearLayout>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+                    <TextView android:id="@+id/tvPace" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--'--&quot;" android:textColor="@color/white" android:textSize="20sp" android:textStyle="bold"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Pace (/km)" android:textColor="#B0BED0" android:textSize="11sp"/>
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="18dp" android:gravity="center_vertical">
+                <LinearLayout android:id="@+id/btnPause" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:clickable="true" android:focusable="true">
+                    <ImageView android:id="@+id/ivPause" android:layout_width="56dp" android:layout_height="56dp" android:padding="16dp" android:src="@drawable/ic_pause" app:tint="@color/white" android:background="@drawable/bg_circle_soft" android:contentDescription="Pause"/>
+                    <TextView android:id="@+id/tvPauseLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Pause" android:textColor="@color/white" android:textSize="12sp"/>
+                </LinearLayout>
+                <LinearLayout android:id="@+id/btnFinish" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:clickable="true" android:focusable="true">
+                    <ImageView android:layout_width="72dp" android:layout_height="72dp" android:padding="20dp" android:src="@drawable/ic_flag" app:tint="@color/pacu_navy" android:background="@drawable/bg_circle_yellow" android:contentDescription="Finish"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:paddingHorizontal="6dp" android:text="Finish" android:textColor="@color/white" android:textSize="12sp" android:textStyle="bold"/>
+                </LinearLayout>
+                <LinearLayout android:id="@+id/btnLock" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:clickable="true" android:focusable="true">
+                    <ImageView android:layout_width="56dp" android:layout_height="56dp" android:padding="16dp" android:src="@drawable/ic_lock" app:tint="@color/white" android:background="@drawable/bg_circle_soft" android:contentDescription="Lock mode"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Lock Mode" android:textColor="@color/white" android:textSize="12sp"/>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+
+    <FrameLayout android:id="@+id/lockOverlay" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:background="#E60B2545" android:clickable="true" android:elevation="24dp" android:focusable="true" android:visibility="gone">
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_gravity="center" android:orientation="vertical" android:gravity="center" android:padding="24dp">
+            <ImageView android:layout_width="64dp" android:layout_height="64dp" android:padding="16dp"
+                android:src="@drawable/ic_lock" app:tint="@color/pacu_yellow" android:background="@drawable/bg_circle_soft"
+                android:contentDescription="Terkunci"/>
+            <TextView android:id="@+id/tvLockTitle" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="16dp" android:gravity="center" android:text="Layar Terkunci"
+                android:textColor="@color/white" android:textSize="20sp" android:textStyle="bold"/>
+            <TextView android:id="@+id/tvLockDesc" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" android:gravity="center" android:text="Tahan layar ini untuk membuka kunci"
+                android:textColor="#D0DCE8" android:textSize="14sp"/>
+        </LinearLayout>
+    </FrameLayout>
+
+    <FrameLayout android:id="@+id/countdown" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#E60B2545" android:clickable="true" android:elevation="28dp" android:focusable="true" android:visibility="gone">
+        <TextView android:id="@+id/tvCountdown" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center"
+            android:gravity="center" android:paddingHorizontal="24dp" android:text="3" android:textColor="@color/pacu_yellow" android:textSize="132sp" android:textStyle="bold"/>
+    </FrameLayout>
+</FrameLayout>
