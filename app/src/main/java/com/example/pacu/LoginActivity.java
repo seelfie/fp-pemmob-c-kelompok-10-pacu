@@ -25,6 +25,11 @@ public class LoginActivity extends AppCompatActivity {
         binding = ActivityLoginBinding.inflate(getLayoutInflater());
         setContentView(binding.getRoot());
         auth = FirebaseAuth.getInstance();
+        String registeredEmail = getIntent().getStringExtra("registered_email");
+
+        if (registeredEmail != null) {
+            binding.etEmail.setText(registeredEmail);
+        }
 
         UiUtil.liveValidate(binding.tilEmail, binding.etEmail, Validator::checkEmail);
 

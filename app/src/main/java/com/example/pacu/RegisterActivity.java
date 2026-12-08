@@ -123,33 +123,53 @@ public class RegisterActivity extends AppCompatActivity {
         });
     }
 
+
     private void saveProfile(FirebaseUser user, String username, String key, String email) {
         Map<String, Object> userDoc = new HashMap<>();
         userDoc.put("uid", user.getUid());
         userDoc.put("username", username);
         userDoc.put("email", email);
-        userDoc.put("weightKg", null); // diisi nanti di Edit Profil
+        userDoc.put("weightKg", null);
         userDoc.put("createdAt", FieldValue.serverTimestamp());
 
         Map<String, Object> nameDoc = new HashMap<>();
         nameDoc.put("uid", user.getUid());
 
-        // Batch = dua tulisan jadi satu paket: berhasil semua atau gagal semua
         WriteBatch batch = db.batch();
         batch.set(db.collection("users").document(user.getUid()), userDoc);
         batch.set(db.collection("usernames").document(key), nameDoc);
+
         batch.commit().addOnCompleteListener(task -> {
             if (task.isSuccessful()) {
-                Intent i = new Intent(this, MainActivity.class);
-                i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
+
+                // Mengakhiri sesi login otomatis setelah registrasi
+                auth.signOut();
+
+                // Arahkan pengguna ke halaman Login
+                Intent i = new Intent(RegisterActivity.this, LoginActivity.class);
+
+                // Kirim email agar bisa diisi otomatis di halaman Login
+                i.putExtra("registered_email", email);
+
+                // Bersihkan halaman registrasi dari back stack
+                i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK |
+                        Intent.FLAG_ACTIVITY_CLEAR_TASK);
+
                 startActivity(i);
+                finish();
+
             } else {
-                user.delete(); // batalkan akun yang setengah jadi
+                user.delete();
+
                 setLoading(false);
-                binding.tilUsername.setError("Username baru saja dipakai orang lain atau terjadi kesalahan. Coba lagi.");
+
+                binding.tilUsername.setError(
+                        "Username baru saja dipakai orang lain atau terjadi kesalahan. Coba lagi."
+                );
             }
         });
     }
+
 
     private void showAuthError(Exception e) {
         if (e instanceof FirebaseAuthUserCollisionException) {

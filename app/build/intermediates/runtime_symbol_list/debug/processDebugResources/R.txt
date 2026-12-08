@@ -3260,6 +3260,16 @@ int drawable notification_template_icon_bg 0x7f08013c
 int drawable notification_template_icon_low_bg 0x7f08013d
 int drawable notification_tile_bg 0x7f08013e
 int drawable notify_panel_notification_icon_bg 0x7f08013f
+int drawable pacu_runner_0 0x7f080148
+int drawable pacu_runner_1 0x7f080149
+int drawable pacu_runner_2 0x7f08014a
+int drawable pacu_runner_3 0x7f08014b
+int drawable pacu_runner_4 0x7f08014c
+int drawable pacu_runner_5 0x7f08014d
+int drawable pacu_runner_6 0x7f08014e
+int drawable pacu_runner_7 0x7f08014f
+int drawable pacu_splash_base 0x7f080150
+int drawable pacu_splash_original 0x7f080151
 int drawable runner_placeholder 0x7f080140
 int drawable slide_1 0x7f080141
 int drawable slide_2 0x7f080142

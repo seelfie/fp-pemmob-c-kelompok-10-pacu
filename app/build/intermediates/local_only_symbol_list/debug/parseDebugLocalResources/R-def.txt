@@ -87,6 +87,16 @@ drawable ic_weight
 drawable logo
 drawable logo_pacu
 drawable mock_route
+drawable pacu_runner_0
+drawable pacu_runner_1
+drawable pacu_runner_2
+drawable pacu_runner_3
+drawable pacu_runner_4
+drawable pacu_runner_5
+drawable pacu_runner_6
+drawable pacu_runner_7
+drawable pacu_splash_base
+drawable pacu_splash_original
 drawable runner_placeholder
 drawable slide_1
 drawable slide_2
