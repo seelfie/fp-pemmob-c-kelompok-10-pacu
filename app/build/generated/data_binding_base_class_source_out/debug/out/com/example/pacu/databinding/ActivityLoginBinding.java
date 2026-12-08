@@ -4,7 +4,9 @@ package com.example.pacu.databinding;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.ImageView;
 import android.widget.ScrollView;
+import android.widget.Space;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -32,6 +34,9 @@ public final class ActivityLoginBinding implements ViewBinding {
   public final TextInputEditText etPassword;
 
   @NonNull
+  public final ImageView ivBg;
+
+  @NonNull
   public final TextInputLayout tilEmail;
 
   @NonNull
@@ -43,18 +48,24 @@ public final class ActivityLoginBinding implements ViewBinding {
   @NonNull
   public final TextView tvGoRegister;
 
+  @NonNull
+  public final Space waveSpacer;
+
   private ActivityLoginBinding(@NonNull ScrollView rootView, @NonNull MaterialButton btnLogin,
       @NonNull TextInputEditText etEmail, @NonNull TextInputEditText etPassword,
-      @NonNull TextInputLayout tilEmail, @NonNull TextInputLayout tilPassword,
-      @NonNull TextView tvForgot, @NonNull TextView tvGoRegister) {
+      @NonNull ImageView ivBg, @NonNull TextInputLayout tilEmail,
+      @NonNull TextInputLayout tilPassword, @NonNull TextView tvForgot,
+      @NonNull TextView tvGoRegister, @NonNull Space waveSpacer) {
     this.rootView = rootView;
     this.btnLogin = btnLogin;
     this.etEmail = etEmail;
     this.etPassword = etPassword;
+    this.ivBg = ivBg;
     this.tilEmail = tilEmail;
     this.tilPassword = tilPassword;
     this.tvForgot = tvForgot;
     this.tvGoRegister = tvGoRegister;
+    this.waveSpacer = waveSpacer;
   }
 
   @Override
@@ -102,6 +113,12 @@ public final class ActivityLoginBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.ivBg;
+      ImageView ivBg = ViewBindings.findChildViewById(rootView, id);
+      if (ivBg == null) {
+        break missingId;
+      }
+
       id = R.id.tilEmail;
       TextInputLayout tilEmail = ViewBindings.findChildViewById(rootView, id);
       if (tilEmail == null) {
@@ -126,8 +143,14 @@ public final class ActivityLoginBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ActivityLoginBinding((ScrollView) rootView, btnLogin, etEmail, etPassword,
-          tilEmail, tilPassword, tvForgot, tvGoRegister);
+      id = R.id.waveSpacer;
+      Space waveSpacer = ViewBindings.findChildViewById(rootView, id);
+      if (waveSpacer == null) {
+        break missingId;
+      }
+
+      return new ActivityLoginBinding((ScrollView) rootView, btnLogin, etEmail, etPassword, ivBg,
+          tilEmail, tilPassword, tvForgot, tvGoRegister, waveSpacer);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

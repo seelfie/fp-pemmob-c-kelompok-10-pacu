@@ -6,6 +6,7 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.ImageView;
 import android.widget.ScrollView;
+import android.widget.Space;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.viewbinding.ViewBinding;
@@ -32,16 +33,24 @@ public final class ActivityForgotPasswordBinding implements ViewBinding {
   public final TextInputEditText etEmail;
 
   @NonNull
+  public final ImageView ivBg;
+
+  @NonNull
   public final TextInputLayout tilEmail;
 
+  @NonNull
+  public final Space waveSpacer;
+
   private ActivityForgotPasswordBinding(@NonNull ScrollView rootView, @NonNull ImageView btnBack,
-      @NonNull MaterialButton btnSend, @NonNull TextInputEditText etEmail,
-      @NonNull TextInputLayout tilEmail) {
+      @NonNull MaterialButton btnSend, @NonNull TextInputEditText etEmail, @NonNull ImageView ivBg,
+      @NonNull TextInputLayout tilEmail, @NonNull Space waveSpacer) {
     this.rootView = rootView;
     this.btnBack = btnBack;
     this.btnSend = btnSend;
     this.etEmail = etEmail;
+    this.ivBg = ivBg;
     this.tilEmail = tilEmail;
+    this.waveSpacer = waveSpacer;
   }
 
   @Override
@@ -89,14 +98,26 @@ public final class ActivityForgotPasswordBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.ivBg;
+      ImageView ivBg = ViewBindings.findChildViewById(rootView, id);
+      if (ivBg == null) {
+        break missingId;
+      }
+
       id = R.id.tilEmail;
       TextInputLayout tilEmail = ViewBindings.findChildViewById(rootView, id);
       if (tilEmail == null) {
         break missingId;
       }
 
+      id = R.id.waveSpacer;
+      Space waveSpacer = ViewBindings.findChildViewById(rootView, id);
+      if (waveSpacer == null) {
+        break missingId;
+      }
+
       return new ActivityForgotPasswordBinding((ScrollView) rootView, btnBack, btnSend, etEmail,
-          tilEmail);
+          ivBg, tilEmail, waveSpacer);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

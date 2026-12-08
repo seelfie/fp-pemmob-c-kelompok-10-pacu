@@ -4,7 +4,9 @@ package com.example.pacu.databinding;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
-import android.widget.FrameLayout;
+import android.widget.ImageView;
+import android.widget.ScrollView;
+import android.widget.Space;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.viewbinding.ViewBinding;
@@ -17,7 +19,7 @@ import java.lang.String;
 
 public final class ActivityWelcomeBinding implements ViewBinding {
   @NonNull
-  private final FrameLayout rootView;
+  private final ScrollView rootView;
 
   @NonNull
   public final MaterialButton btnLogin;
@@ -25,16 +27,24 @@ public final class ActivityWelcomeBinding implements ViewBinding {
   @NonNull
   public final MaterialButton btnRegister;
 
-  private ActivityWelcomeBinding(@NonNull FrameLayout rootView, @NonNull MaterialButton btnLogin,
-      @NonNull MaterialButton btnRegister) {
+  @NonNull
+  public final ImageView ivBg;
+
+  @NonNull
+  public final Space waveSpacer;
+
+  private ActivityWelcomeBinding(@NonNull ScrollView rootView, @NonNull MaterialButton btnLogin,
+      @NonNull MaterialButton btnRegister, @NonNull ImageView ivBg, @NonNull Space waveSpacer) {
     this.rootView = rootView;
     this.btnLogin = btnLogin;
     this.btnRegister = btnRegister;
+    this.ivBg = ivBg;
+    this.waveSpacer = waveSpacer;
   }
 
   @Override
   @NonNull
-  public FrameLayout getRoot() {
+  public ScrollView getRoot() {
     return rootView;
   }
 
@@ -71,7 +81,20 @@ public final class ActivityWelcomeBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ActivityWelcomeBinding((FrameLayout) rootView, btnLogin, btnRegister);
+      id = R.id.ivBg;
+      ImageView ivBg = ViewBindings.findChildViewById(rootView, id);
+      if (ivBg == null) {
+        break missingId;
+      }
+
+      id = R.id.waveSpacer;
+      Space waveSpacer = ViewBindings.findChildViewById(rootView, id);
+      if (waveSpacer == null) {
+        break missingId;
+      }
+
+      return new ActivityWelcomeBinding((ScrollView) rootView, btnLogin, btnRegister, ivBg,
+          waveSpacer);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

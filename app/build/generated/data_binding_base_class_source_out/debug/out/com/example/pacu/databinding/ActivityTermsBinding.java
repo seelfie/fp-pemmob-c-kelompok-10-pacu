@@ -4,6 +4,7 @@ package com.example.pacu.databinding;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.FrameLayout;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
 import androidx.annotation.NonNull;
@@ -17,7 +18,7 @@ import java.lang.String;
 
 public final class ActivityTermsBinding implements ViewBinding {
   @NonNull
-  private final LinearLayout rootView;
+  private final FrameLayout rootView;
 
   @NonNull
   public final ImageView btnBack;
@@ -25,7 +26,7 @@ public final class ActivityTermsBinding implements ViewBinding {
   @NonNull
   public final LinearLayout content;
 
-  private ActivityTermsBinding(@NonNull LinearLayout rootView, @NonNull ImageView btnBack,
+  private ActivityTermsBinding(@NonNull FrameLayout rootView, @NonNull ImageView btnBack,
       @NonNull LinearLayout content) {
     this.rootView = rootView;
     this.btnBack = btnBack;
@@ -34,7 +35,7 @@ public final class ActivityTermsBinding implements ViewBinding {
 
   @Override
   @NonNull
-  public LinearLayout getRoot() {
+  public FrameLayout getRoot() {
     return rootView;
   }
 
@@ -71,7 +72,7 @@ public final class ActivityTermsBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ActivityTermsBinding((LinearLayout) rootView, btnBack, content);
+      return new ActivityTermsBinding((FrameLayout) rootView, btnBack, content);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

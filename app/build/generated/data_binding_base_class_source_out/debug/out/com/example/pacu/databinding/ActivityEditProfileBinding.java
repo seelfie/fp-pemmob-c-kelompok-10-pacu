@@ -7,7 +7,6 @@ import android.view.ViewGroup;
 import android.widget.FrameLayout;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
-import android.widget.ScrollView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.viewbinding.ViewBinding;
@@ -21,7 +20,7 @@ import java.lang.String;
 
 public final class ActivityEditProfileBinding implements ViewBinding {
   @NonNull
-  private final ScrollView rootView;
+  private final FrameLayout rootView;
 
   @NonNull
   public final FrameLayout avatarBox;
@@ -38,7 +37,7 @@ public final class ActivityEditProfileBinding implements ViewBinding {
   @NonNull
   public final LinearLayout rows;
 
-  private ActivityEditProfileBinding(@NonNull ScrollView rootView, @NonNull FrameLayout avatarBox,
+  private ActivityEditProfileBinding(@NonNull FrameLayout rootView, @NonNull FrameLayout avatarBox,
       @NonNull ImageView btnBack, @NonNull MaterialButton btnLogout,
       @NonNull ShapeableImageView ivAvatar, @NonNull LinearLayout rows) {
     this.rootView = rootView;
@@ -51,7 +50,7 @@ public final class ActivityEditProfileBinding implements ViewBinding {
 
   @Override
   @NonNull
-  public ScrollView getRoot() {
+  public FrameLayout getRoot() {
     return rootView;
   }
 
@@ -106,7 +105,7 @@ public final class ActivityEditProfileBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ActivityEditProfileBinding((ScrollView) rootView, avatarBox, btnBack, btnLogout,
+      return new ActivityEditProfileBinding((FrameLayout) rootView, avatarBox, btnBack, btnLogout,
           ivAvatar, rows);
     }
     String missingId = rootView.getResources().getResourceName(id);

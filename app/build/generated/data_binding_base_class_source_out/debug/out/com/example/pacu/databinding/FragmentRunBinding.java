@@ -4,7 +4,7 @@ package com.example.pacu.databinding;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
-import android.widget.ScrollView;
+import android.widget.FrameLayout;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.viewbinding.ViewBinding;
@@ -17,7 +17,7 @@ import java.lang.String;
 
 public final class FragmentRunBinding implements ViewBinding {
   @NonNull
-  private final ScrollView rootView;
+  private final FrameLayout rootView;
 
   @NonNull
   public final MaterialCardView cardFree;
@@ -25,7 +25,7 @@ public final class FragmentRunBinding implements ViewBinding {
   @NonNull
   public final MaterialCardView cardRoute;
 
-  private FragmentRunBinding(@NonNull ScrollView rootView, @NonNull MaterialCardView cardFree,
+  private FragmentRunBinding(@NonNull FrameLayout rootView, @NonNull MaterialCardView cardFree,
       @NonNull MaterialCardView cardRoute) {
     this.rootView = rootView;
     this.cardFree = cardFree;
@@ -34,7 +34,7 @@ public final class FragmentRunBinding implements ViewBinding {
 
   @Override
   @NonNull
-  public ScrollView getRoot() {
+  public FrameLayout getRoot() {
     return rootView;
   }
 
@@ -71,7 +71,7 @@ public final class FragmentRunBinding implements ViewBinding {
         break missingId;
       }
 
-      return new FragmentRunBinding((ScrollView) rootView, cardFree, cardRoute);
+      return new FragmentRunBinding((FrameLayout) rootView, cardFree, cardRoute);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

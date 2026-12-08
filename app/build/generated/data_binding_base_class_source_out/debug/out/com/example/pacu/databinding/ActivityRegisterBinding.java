@@ -5,7 +5,9 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.CheckBox;
+import android.widget.ImageView;
 import android.widget.ScrollView;
+import android.widget.Space;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -39,6 +41,9 @@ public final class ActivityRegisterBinding implements ViewBinding {
   public final TextInputEditText etUsername;
 
   @NonNull
+  public final ImageView ivBg;
+
+  @NonNull
   public final TextInputLayout tilEmail;
 
   @NonNull
@@ -53,23 +58,28 @@ public final class ActivityRegisterBinding implements ViewBinding {
   @NonNull
   public final TextView tvTerms;
 
+  @NonNull
+  public final Space waveSpacer;
+
   private ActivityRegisterBinding(@NonNull ScrollView rootView, @NonNull MaterialButton btnRegister,
       @NonNull CheckBox cbTerms, @NonNull TextInputEditText etEmail,
       @NonNull TextInputEditText etPassword, @NonNull TextInputEditText etUsername,
-      @NonNull TextInputLayout tilEmail, @NonNull TextInputLayout tilPassword,
-      @NonNull TextInputLayout tilUsername, @NonNull TextView tvGoLogin,
-      @NonNull TextView tvTerms) {
+      @NonNull ImageView ivBg, @NonNull TextInputLayout tilEmail,
+      @NonNull TextInputLayout tilPassword, @NonNull TextInputLayout tilUsername,
+      @NonNull TextView tvGoLogin, @NonNull TextView tvTerms, @NonNull Space waveSpacer) {
     this.rootView = rootView;
     this.btnRegister = btnRegister;
     this.cbTerms = cbTerms;
     this.etEmail = etEmail;
     this.etPassword = etPassword;
     this.etUsername = etUsername;
+    this.ivBg = ivBg;
     this.tilEmail = tilEmail;
     this.tilPassword = tilPassword;
     this.tilUsername = tilUsername;
     this.tvGoLogin = tvGoLogin;
     this.tvTerms = tvTerms;
+    this.waveSpacer = waveSpacer;
   }
 
   @Override
@@ -129,6 +139,12 @@ public final class ActivityRegisterBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.ivBg;
+      ImageView ivBg = ViewBindings.findChildViewById(rootView, id);
+      if (ivBg == null) {
+        break missingId;
+      }
+
       id = R.id.tilEmail;
       TextInputLayout tilEmail = ViewBindings.findChildViewById(rootView, id);
       if (tilEmail == null) {
@@ -159,8 +175,15 @@ public final class ActivityRegisterBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.waveSpacer;
+      Space waveSpacer = ViewBindings.findChildViewById(rootView, id);
+      if (waveSpacer == null) {
+        break missingId;
+      }
+
       return new ActivityRegisterBinding((ScrollView) rootView, btnRegister, cbTerms, etEmail,
-          etPassword, etUsername, tilEmail, tilPassword, tilUsername, tvGoLogin, tvTerms);
+          etPassword, etUsername, ivBg, tilEmail, tilPassword, tilUsername, tvGoLogin, tvTerms,
+          waveSpacer);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

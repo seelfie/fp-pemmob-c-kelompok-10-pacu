@@ -35,8 +35,11 @@
         <item>9. Perubahan Ketentuan</item>
     </string-array>
     <color name="pacu_bg">#F4FAFF</color>
+    <color name="pacu_blue">#13315C</color>
     <color name="pacu_error">#D32F2F</color>
+    <color name="pacu_gray">#E0E0E0</color>
     <color name="pacu_grey">#E0E0E0</color>
+    <color name="pacu_muted">#6B7A90</color>
     <color name="pacu_navy">#0B2545</color>
     <color name="pacu_navy_2">#13315C</color>
     <color name="pacu_text_secondary">#5C6B7F</color>
@@ -49,7 +52,7 @@
     <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCELNglW92IvQ0fPbg4lVramgQ-7Qy-eS4</string>
     <string name="google_storage_bucket" translatable="false">pacu-running-app.firebasestorage.app</string>
     <string name="project_id" translatable="false">pacu-running-app</string>
-    <string name="tagline">Teman lari andalanmu</string>
+    <string name="tagline">Your best option for lifestyle</string>
     <style name="Circle"><item name="cornerFamily">rounded</item><item name="cornerSize">50%</item></style>
     <style name="Mock"/>
     <style name="Mock.Label">
@@ -73,6 +76,12 @@
     </style>
     <style name="Theme.PACU.BottomSheet" parent="Theme.MaterialComponents.Light.BottomSheetDialog">
         <item name="bottomSheetStyle">@style/Widget.PACU.BottomSheet.Modal</item>
+    </style>
+    <style name="Theme.PACU.Splash" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="android:windowBackground">@color/white</item>
+        <item name="android:statusBarColor">@color/white</item>
+        <item name="android:navigationBarColor">@color/white</item>
+        <item name="android:windowLightStatusBar">true</item>
     </style>
     <style name="Tx"/>
     <style name="Tx.Body"><item name="android:textColor">@color/pacu_text_secondary</item><item name="android:textSize">13sp</item></style>

@@ -5,8 +5,7 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.FrameLayout;
-import android.widget.LinearLayout;
-import android.widget.TextView;
+import android.widget.ImageView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.viewbinding.ViewBinding;
@@ -18,32 +17,19 @@ import java.lang.String;
 
 public final class ItemOnboardingBinding implements ViewBinding {
   @NonNull
-  private final LinearLayout rootView;
+  private final FrameLayout rootView;
 
   @NonNull
-  public final FrameLayout mockContainer;
+  public final ImageView ivSlide;
 
-  @NonNull
-  public final TextView tvChip;
-
-  @NonNull
-  public final TextView tvDesc;
-
-  @NonNull
-  public final TextView tvTitle;
-
-  private ItemOnboardingBinding(@NonNull LinearLayout rootView, @NonNull FrameLayout mockContainer,
-      @NonNull TextView tvChip, @NonNull TextView tvDesc, @NonNull TextView tvTitle) {
+  private ItemOnboardingBinding(@NonNull FrameLayout rootView, @NonNull ImageView ivSlide) {
     this.rootView = rootView;
-    this.mockContainer = mockContainer;
-    this.tvChip = tvChip;
-    this.tvDesc = tvDesc;
-    this.tvTitle = tvTitle;
+    this.ivSlide = ivSlide;
   }
 
   @Override
   @NonNull
-  public LinearLayout getRoot() {
+  public FrameLayout getRoot() {
     return rootView;
   }
 
@@ -68,32 +54,13 @@ public final class ItemOnboardingBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
-      id = R.id.mockContainer;
-      FrameLayout mockContainer = ViewBindings.findChildViewById(rootView, id);
-      if (mockContainer == null) {
+      id = R.id.ivSlide;
+      ImageView ivSlide = ViewBindings.findChildViewById(rootView, id);
+      if (ivSlide == null) {
         break missingId;
       }
 
-      id = R.id.tvChip;
-      TextView tvChip = ViewBindings.findChildViewById(rootView, id);
-      if (tvChip == null) {
-        break missingId;
-      }
-
-      id = R.id.tvDesc;
-      TextView tvDesc = ViewBindings.findChildViewById(rootView, id);
-      if (tvDesc == null) {
-        break missingId;
-      }
-
-      id = R.id.tvTitle;
-      TextView tvTitle = ViewBindings.findChildViewById(rootView, id);
-      if (tvTitle == null) {
-        break missingId;
-      }
-
-      return new ItemOnboardingBinding((LinearLayout) rootView, mockContainer, tvChip, tvDesc,
-          tvTitle);
+      return new ItemOnboardingBinding((FrameLayout) rootView, ivSlide);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

@@ -79,3 +79,4 @@
             android:gravity="center" android:paddingHorizontal="24dp" android:text="3" android:textColor="@color/pacu_yellow" android:textSize="132sp" android:textStyle="bold"/>
     </FrameLayout>
 </FrameLayout>
+

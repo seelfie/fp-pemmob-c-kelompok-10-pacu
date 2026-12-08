@@ -18,4 +18,5 @@ public class RunEntity {
     public double paceSecPerKm() {
         return distanceM > 10 ? durationSec / (distanceM / 1000.0) : 0;
     }
+    public double distanceKm() { return distanceM / 1000.0; }
 }

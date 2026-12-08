@@ -4,10 +4,10 @@ package com.example.pacu.databinding;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.FrameLayout;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
-import androidx.core.widget.NestedScrollView;
 import androidx.recyclerview.widget.RecyclerView;
 import androidx.viewbinding.ViewBinding;
 import androidx.viewbinding.ViewBindings;
@@ -20,7 +20,7 @@ import java.lang.String;
 
 public final class FragmentProfileBinding implements ViewBinding {
   @NonNull
-  private final NestedScrollView rootView;
+  private final FrameLayout rootView;
 
   @NonNull
   public final MaterialButton btnAi;
@@ -43,7 +43,7 @@ public final class FragmentProfileBinding implements ViewBinding {
   @NonNull
   public final TextView tvName;
 
-  private FragmentProfileBinding(@NonNull NestedScrollView rootView, @NonNull MaterialButton btnAi,
+  private FragmentProfileBinding(@NonNull FrameLayout rootView, @NonNull MaterialButton btnAi,
       @NonNull MaterialButton btnEdit, @NonNull ShapeableImageView ivAvatar,
       @NonNull RecyclerView rv, @NonNull TextView tvCount, @NonNull TextView tvEmpty,
       @NonNull TextView tvName) {
@@ -59,7 +59,7 @@ public final class FragmentProfileBinding implements ViewBinding {
 
   @Override
   @NonNull
-  public NestedScrollView getRoot() {
+  public FrameLayout getRoot() {
     return rootView;
   }
 
@@ -126,7 +126,7 @@ public final class FragmentProfileBinding implements ViewBinding {
         break missingId;
       }
 
-      return new FragmentProfileBinding((NestedScrollView) rootView, btnAi, btnEdit, ivAvatar, rv,
+      return new FragmentProfileBinding((FrameLayout) rootView, btnAi, btnEdit, ivAvatar, rv,
           tvCount, tvEmpty, tvName);
     }
     String missingId = rootView.getResources().getResourceName(id);

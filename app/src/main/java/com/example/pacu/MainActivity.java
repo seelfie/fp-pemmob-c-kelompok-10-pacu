@@ -1,6 +1,7 @@
 package com.example.pacu;
 
 import android.content.Intent;
+import android.net.Uri;
 import android.os.Bundle;
 
 import androidx.annotation.Nullable;
@@ -9,9 +10,10 @@ import androidx.fragment.app.Fragment;
 
 import com.example.pacu.databinding.ActivityMainBinding;
 import com.google.firebase.auth.FirebaseAuth;
+import com.google.firebase.auth.FirebaseUser;
 
 /** Wadah 4 tab: Profil, Dashboard, Lari, Progress. */
-public class MainActivity extends AppCompatActivity {
+public class MainActivity extends AppCompatActivity implements DashboardFragment.Listener {
 
     private ActivityMainBinding b;
 
@@ -48,8 +50,32 @@ public class MainActivity extends AppCompatActivity {
         Fragment f;
         if (id == R.id.nav_profile) f = new ProfileFragment();
         else if (id == R.id.nav_run) f = new RunFragment();
-        else if (id == R.id.nav_progress) f = PlaceholderFragment.of("Progress", "Grafik kilometer harian dan Personal Record hadir di tahap berikutnya.");
-        else f = PlaceholderFragment.of("Dashboard", "Daily challenge, Today Stats, dan Recent Activities hadir di tahap berikutnya.");
+        else if (id == R.id.nav_progress) f = new ProgressFragment();
+        else f = DashboardFragment.newInstance(username(), photoUrl());
         getSupportFragmentManager().beginTransaction().replace(R.id.container, f).commit();
     }
+
+    /* ---- data profil untuk header Dashboard ---- */
+
+    private String username() {
+        FirebaseUser u = FirebaseAuth.getInstance().getCurrentUser();
+        if (u == null) return "";
+        String name = u.getDisplayName();
+        if (name != null && !name.trim().isEmpty()) return name;
+        String email = u.getEmail();
+        return email != null && email.contains("@") ? email.substring(0, email.indexOf('@')) : "Pelari";
+    }
+
+    private String photoUrl() {
+        FirebaseUser u = FirebaseAuth.getInstance().getCurrentUser();
+        Uri p = u == null ? null : u.getPhotoUrl();
+        return p == null ? null : p.toString();
+    }
+
+    /* ---- navigasi dari tombol di Dashboard ---- */
+
+    @Override public void onStartChallenge(int targetMinutes) { b.bottomNav.setSelectedItemId(R.id.nav_run); }
+    @Override public void onStartRun() { b.bottomNav.setSelectedItemId(R.id.nav_run); }
+    @Override public void onSeeAllStats() { b.bottomNav.setSelectedItemId(R.id.nav_progress); }
+    @Override public void onSeeAllActivities() { b.bottomNav.setSelectedItemId(R.id.nav_profile); }
 }

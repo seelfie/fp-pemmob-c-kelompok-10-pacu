@@ -5,9 +5,9 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.EditText;
+import android.widget.FrameLayout;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
-import android.widget.ScrollView;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -22,7 +22,7 @@ import java.lang.String;
 
 public final class ActivitySaveRunBinding implements ViewBinding {
   @NonNull
-  private final ScrollView rootView;
+  private final FrameLayout rootView;
 
   @NonNull
   public final ImageView btnBack;
@@ -63,7 +63,7 @@ public final class ActivitySaveRunBinding implements ViewBinding {
   @NonNull
   public final TextView tvTag;
 
-  private ActivitySaveRunBinding(@NonNull ScrollView rootView, @NonNull ImageView btnBack,
+  private ActivitySaveRunBinding(@NonNull FrameLayout rootView, @NonNull ImageView btnBack,
       @NonNull MaterialButton btnSave, @NonNull EditText etNote, @NonNull EditText etTitle,
       @NonNull FragmentContainerView map, @NonNull LinearLayout rowFeeling,
       @NonNull LinearLayout rowMapType, @NonNull LinearLayout rowMedia,
@@ -87,7 +87,7 @@ public final class ActivitySaveRunBinding implements ViewBinding {
 
   @Override
   @NonNull
-  public ScrollView getRoot() {
+  public FrameLayout getRoot() {
     return rootView;
   }
 
@@ -190,7 +190,7 @@ public final class ActivitySaveRunBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ActivitySaveRunBinding((ScrollView) rootView, btnBack, btnSave, etNote, etTitle,
+      return new ActivitySaveRunBinding((FrameLayout) rootView, btnBack, btnSave, etNote, etTitle,
           map, rowFeeling, rowMapType, rowMedia, rowTag, tvFeeling, tvMapType, tvMediaCount, tvTag);
     }
     String missingId = rootView.getResources().getResourceName(id);

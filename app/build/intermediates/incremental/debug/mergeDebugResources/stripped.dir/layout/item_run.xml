@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginVertical="6dp"
+    app:cardCornerRadius="16dp" app:cardElevation="2dp" app:cardBackgroundColor="@color/white">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="14dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+        <com.google.android.material.imageview.ShapeableImageView android:id="@+id/ivAvatar"
+            android:layout_width="40dp" android:layout_height="40dp" android:scaleType="centerCrop"
+            app:shapeAppearanceOverlay="@style/Circle" android:contentDescription="@null"/>
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="10dp">
+            <TextView android:id="@+id/tvUser" style="@style/Tx.Value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="14sp"/>
+            <TextView android:id="@+id/tvMeta" style="@style/Tx.Body" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="11sp"/>
+        </LinearLayout>
+        <ImageButton android:id="@+id/btnMore" android:layout_width="40dp" android:layout_height="40dp"
+            android:src="@drawable/ic_more" android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="Menu"/>
+    </LinearLayout>
+    <TextView android:id="@+id/tvTitle" style="@style/Tx.Title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:textStyle="bold"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="6dp">
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <TextView style="@style/Tx.Body" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Jarak" android:textSize="11sp"/>
+            <TextView android:id="@+id/tvDist" style="@style/Tx.Value" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <TextView style="@style/Tx.Body" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Pace" android:textSize="11sp"/>
+            <TextView android:id="@+id/tvPace" style="@style/Tx.Value" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+    </LinearLayout>
+    <com.example.pacu.RouteView android:id="@+id/route" android:layout_width="match_parent" android:layout_height="150dp" android:layout_marginTop="10dp"/>
+    <LinearLayout android:id="@+id/mediaRow" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="8dp"/>
+</LinearLayout>
+</com.google.android.material.card.MaterialCardView>
+
