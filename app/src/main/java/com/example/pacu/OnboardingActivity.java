@@ -31,7 +31,7 @@ public class OnboardingActivity extends AppCompatActivity {
         binding = ActivityOnboardingBinding.inflate(getLayoutInflater());
         setContentView(binding.getRoot());
 
-        binding.pager.setAdapter(new OnboardingAdapter(this));
+        binding.pager.setAdapter(new OnboardingAdapter());
         buildDots();
         selectDot(0);
 
