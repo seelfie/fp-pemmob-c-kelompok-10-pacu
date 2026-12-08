@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">PACU</string>
-    <string name="tagline">Teman lari andalanmu</string>
+    <string name="tagline">Your best option for lifestyle</string>
 
     <string-array name="onb_titles">
         <item>Statistik Lari</item>

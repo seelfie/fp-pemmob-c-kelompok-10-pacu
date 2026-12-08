@@ -11,6 +11,13 @@
         <item name="android:windowLightStatusBar">true</item>
     </style>
 
+    <style name="Theme.PACU.Splash" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="android:windowBackground">@color/white</item>
+        <item name="android:statusBarColor">@color/white</item>
+        <item name="android:navigationBarColor">@color/white</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
     <!-- Tombol utama (navy) -->
     <style name="Widget.PACU.Button" parent="Widget.MaterialComponents.Button">
         <item name="backgroundTint">@color/pacu_navy</item>
