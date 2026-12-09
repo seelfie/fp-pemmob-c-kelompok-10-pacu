@@ -63,6 +63,12 @@ public class RunActivity extends AppCompatActivity implements OnMapReadyCallback
                 else Snackbar.make(b.getRoot(), "Izin lokasi dibutuhkan untuk berlari", Snackbar.LENGTH_LONG).show();
             });
 
+    private final ActivityResultLauncher<String> stepPermissionLauncher = registerForActivityResult(
+            new ActivityResultContracts.RequestPermission(), granted -> {
+                if (!granted) Toast.makeText(this, "Izin langkah ditolak; memakai akselerometer", Toast.LENGTH_SHORT).show();
+                if (hasLoc() && !runUi && !isFinishing()) startCountdown();
+            });
+
     @Override
     protected void onCreate(@Nullable Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -82,6 +88,13 @@ public class RunActivity extends AppCompatActivity implements OnMapReadyCallback
 
         b.btnStart.setOnClickListener(v -> {
             if (!hasLoc()) { permLauncher.launch(permissions()); return; }
+            if (Build.VERSION.SDK_INT >= 29 && sm != null
+                    && sm.getDefaultSensor(Sensor.TYPE_STEP_COUNTER) != null
+                    && ContextCompat.checkSelfPermission(this, Manifest.permission.ACTIVITY_RECOGNITION)
+                    != PackageManager.PERMISSION_GRANTED) {
+                stepPermissionLauncher.launch(Manifest.permission.ACTIVITY_RECOGNITION);
+                return;
+            }
             startCountdown();
         });
         b.btnLayers.setOnClickListener(v -> {

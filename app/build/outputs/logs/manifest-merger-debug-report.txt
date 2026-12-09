@@ -1,16 +1,16 @@
 -- Merging decision tree log ---
 meta-data#com.google.android.geo.API_KEY
-INJECTED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:20:9-100
+INJECTED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:23:9-100
 	android:value
 		INJECTED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:20:66-97
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:23:66-97
 	android:name
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:20:20-65
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:23:20-65
 manifest
-ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:2:1-49:12
-INJECTED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:2:1-49:12
-INJECTED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:2:1-49:12
-INJECTED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:2:1-49:12
+ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:2:1-52:12
+INJECTED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:2:1-52:12
+INJECTED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:2:1-52:12
+INJECTED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:2:1-52:12
 MERGED from [androidx.databinding:viewbinding:9.4.1] C:\Users\SILFI\.gradle\caches\9.6.0\transforms\fe5d4899f2137b7084270db362d04d75\transformed\viewbinding-9.4.1\AndroidManifest.xml:2:1-7:12
 MERGED from [com.google.android.material:material:1.12.0] C:\Users\SILFI\.gradle\caches\9.6.0\transforms\51de56cd444728005350a314417f273b\transformed\material-1.12.0\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] C:\Users\SILFI\.gradle\caches\9.6.0\transforms\6898ce3767906ebd397d8fc79ee229e7\transformed\constraintlayout-2.2.0\AndroidManifest.xml:2:1-9:12
@@ -172,9 +172,17 @@ MERGED from [com.google.android.gms:play-services-measurement-sdk-api:24.0.0] C:
 MERGED from [com.google.android.gms:play-services-measurement-sdk-api:24.0.0] C:\Users\SILFI\.gradle\caches\9.6.0\transforms\4ee667494d8f5b915f4a5e600380d05a\transformed\play-services-measurement-sdk-api-24.0.0\AndroidManifest.xml:25:5-68
 	android:name
 		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:10:22-65
+uses-permission#android.permission.ACTIVITY_RECOGNITION
+ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:12:5-79
+	android:name
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:12:22-76
+uses-permission#android.permission.FOREGROUND_SERVICE_HEALTH
+ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:13:5-84
+	android:name
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:13:22-81
 application
-ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:12:5-48:19
-INJECTED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:12:5-48:19
+ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:15:5-51:19
+INJECTED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:15:5-51:19
 MERGED from [com.google.android.material:material:1.12.0] C:\Users\SILFI\.gradle\caches\9.6.0\transforms\51de56cd444728005350a314417f273b\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
 MERGED from [com.google.android.material:material:1.12.0] C:\Users\SILFI\.gradle\caches\9.6.0\transforms\51de56cd444728005350a314417f273b\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
 MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] C:\Users\SILFI\.gradle\caches\9.6.0\transforms\6898ce3767906ebd397d8fc79ee229e7\transformed\constraintlayout-2.2.0\AndroidManifest.xml:7:5-20
@@ -256,137 +264,137 @@ MERGED from [com.google.android.play:core-common:2.0.3] C:\Users\SILFI\.gradle\c
 	android:appComponentFactory
 		ADDED from [androidx.core:core:1.13.1] C:\Users\SILFI\.gradle\caches\9.6.0\transforms\6e32df3cd81a6e5ecf6030b3b265072f\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
 	android:supportsRtl
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:17:9-35
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:20:9-35
 	android:label
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:16:9-41
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:19:9-41
 	android:roundIcon
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:15:9-54
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:18:9-54
 	android:icon
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:14:9-43
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:17:9-43
 	android:allowBackup
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:13:9-35
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:16:9-35
 	android:theme
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:18:9-42
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:21:9-42
 activity#com.example.pacu.SplashActivity
-ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:22:9-30:20
+ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:25:9-33:20
 	android:exported
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:24:13-36
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:27:13-36
 	android:theme
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:25:13-53
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:28:13-53
 	android:name
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:23:13-43
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:26:13-43
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:26:13-29:29
+ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:29:13-32:29
 action#android.intent.action.MAIN
-ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:27:17-69
+ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:30:17-69
 	android:name
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:27:25-66
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:30:25-66
 category#android.intent.category.LAUNCHER
-ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:28:17-77
+ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:31:17-77
 	android:name
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:28:27-74
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:31:27-74
 activity#com.example.pacu.OnboardingActivity
-ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:31:9-81
+ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:34:9-81
 	android:exported
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:31:54-78
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:34:54-78
 	android:name
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:31:19-53
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:34:19-53
 activity#com.example.pacu.WelcomeActivity
-ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:32:9-78
+ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:35:9-78
 	android:exported
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:32:51-75
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:35:51-75
 	android:name
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:32:19-50
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:35:19-50
 activity#com.example.pacu.RegisterActivity
-ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:33:9-122
+ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:36:9-122
 	android:windowSoftInputMode
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:33:77-119
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:36:77-119
 	android:exported
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:33:52-76
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:36:52-76
 	android:name
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:33:19-51
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:36:19-51
 activity#com.example.pacu.LoginActivity
-ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:34:9-119
+ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:37:9-119
 	android:windowSoftInputMode
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:34:74-116
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:37:74-116
 	android:exported
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:34:49-73
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:37:49-73
 	android:name
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:34:19-48
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:37:19-48
 activity#com.example.pacu.ForgotPasswordActivity
-ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:35:9-128
+ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:38:9-128
 	android:windowSoftInputMode
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:35:83-125
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:38:83-125
 	android:exported
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:35:58-82
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:38:58-82
 	android:name
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:35:19-57
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:38:19-57
 activity#com.example.pacu.TermsActivity
-ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:36:9-76
+ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:39:9-76
 	android:exported
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:36:49-73
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:39:49-73
 	android:name
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:36:19-48
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:39:19-48
 activity#com.example.pacu.MainActivity
-ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:37:9-106
+ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:40:9-106
 	android:launchMode
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:37:73-103
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:40:73-103
 	android:exported
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:37:48-72
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:40:48-72
 	android:name
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:37:19-47
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:40:19-47
 activity#com.example.pacu.EditProfileActivity
-ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:38:9-82
+ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:41:9-82
 	android:exported
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:38:55-79
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:41:55-79
 	android:name
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:38:19-54
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:41:19-54
 activity#com.example.pacu.CropAvatarActivity
-ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:39:9-81
+ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:42:9-81
 	android:exported
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:39:54-78
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:42:54-78
 	android:name
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:39:19-53
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:42:19-53
 activity#com.example.pacu.RouteSelectActivity
-ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:40:9-125
+ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:43:9-125
 	android:windowSoftInputMode
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:40:80-122
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:43:80-122
 	android:exported
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:40:55-79
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:43:55-79
 	android:name
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:40:19-54
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:43:19-54
 activity#com.example.pacu.RunActivity
-ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:41:9-42:52
+ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:44:9-45:52
 	android:screenOrientation
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:42:13-49
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:45:13-49
 	android:launchMode
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:41:72-102
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:44:72-102
 	android:exported
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:41:47-71
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:44:47-71
 	android:name
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:41:19-46
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:44:19-46
 activity#com.example.pacu.SaveRunActivity
-ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:43:9-121
+ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:46:9-121
 	android:windowSoftInputMode
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:43:76-118
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:46:76-118
 	android:exported
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:43:51-75
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:46:51-75
 	android:name
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:43:19-50
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:46:19-50
 activity#com.example.pacu.RunDetailActivity
-ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:44:9-80
+ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:47:9-80
 	android:exported
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:44:53-77
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:47:53-77
 	android:name
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:44:19-52
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:47:19-52
 service#com.example.pacu.RunService
-ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:46:9-47:56
+ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:49:9-50:63
 	android:exported
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:46:45-69
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:49:45-69
 	android:foregroundServiceType
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:47:13-53
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:50:13-60
 	android:name
-		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:46:18-44
+		ADDED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml:49:18-44
 uses-sdk
 INJECTED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from C:\Users\SILFI\AndroidStudioProjects\fp-pemmob-c-kelompok-10-pacu\app\src\main\AndroidManifest.xml

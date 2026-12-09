@@ -18,6 +18,7 @@ public class RouteThumbView extends View {
 
     private final List<double[]> pts = new ArrayList<>();
     private boolean mapStyle = false;
+    private boolean fullWidth = false;
 
     private final Paint bg = new Paint(Paint.ANTI_ALIAS_FLAG);
     private final Paint patch = new Paint(Paint.ANTI_ALIAS_FLAG);
@@ -63,6 +64,9 @@ public class RouteThumbView extends View {
 
     public void setMapStyle(boolean on) { mapStyle = on; invalidate(); }
 
+    /** true -> rute memakai seluruh lebar (untuk modal detail), bukan hanya sisi kanan. */
+    public void setFullWidth(boolean on) { fullWidth = on; invalidate(); }
+
     /** Format: "lat,lng;lat,lng;..." (boleh null/kosong). */
     public void setRoute(@Nullable String polyline) {
         pts.clear();
@@ -84,7 +88,7 @@ public class RouteThumbView extends View {
         drawBackground(canvas, w, h);
 
         float pad = (mapStyle ? 14 : 9) * d;
-        float l = mapStyle ? w * 0.42f : pad;
+        float l = (mapStyle && !fullWidth) ? w * 0.42f : pad;
         float r = w - pad;
         float t = (mapStyle ? 26 : 9) * d;
         float b = h - pad;

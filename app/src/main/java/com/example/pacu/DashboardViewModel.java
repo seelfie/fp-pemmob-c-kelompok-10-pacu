@@ -27,6 +27,7 @@ public class DashboardViewModel extends AndroidViewModel {
         public List<RunEntity> recent = new ArrayList<>();
         public List<RunStats.RecordEvent> records = new ArrayList<>();
         public DailyChallenge challenge;
+        public List<RunEntity> all = new ArrayList<>();
     }
 
     private final LiveData<List<RunEntity>> runs;
@@ -59,6 +60,7 @@ public class DashboardViewModel extends AndroidViewModel {
         s.loaded = list != null;
         s.challenge = challenge.getValue();
         if (list == null) list = new ArrayList<>();
+        s.all = list;
 
         LocalDate today = LocalDate.now();
         List<RunEntity> week = RunStats.thisWeek(list, today);

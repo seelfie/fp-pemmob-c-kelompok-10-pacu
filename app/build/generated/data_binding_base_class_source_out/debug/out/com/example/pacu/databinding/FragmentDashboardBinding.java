@@ -40,6 +40,18 @@ public final class FragmentDashboardBinding implements ViewBinding {
   public final MaterialButton btnStartChallenge;
 
   @NonNull
+  public final MaterialCardView cardDistance;
+
+  @NonNull
+  public final MaterialCardView cardKcal;
+
+  @NonNull
+  public final MaterialCardView cardPace;
+
+  @NonNull
+  public final MaterialCardView cardWeek;
+
+  @NonNull
   public final LinearLayout chipTarget;
 
   @NonNull
@@ -104,8 +116,10 @@ public final class FragmentDashboardBinding implements ViewBinding {
 
   private FragmentDashboardBinding(@NonNull FrameLayout rootView, @NonNull MiniBarsView barsKcal,
       @NonNull ImageButton btnBell, @NonNull MaterialButton btnEmptyStart,
-      @NonNull MaterialButton btnStartChallenge, @NonNull LinearLayout chipTarget,
-      @NonNull View dotBell, @NonNull MaterialCardView emptyRecent, @NonNull ImageView ivAvatar,
+      @NonNull MaterialButton btnStartChallenge, @NonNull MaterialCardView cardDistance,
+      @NonNull MaterialCardView cardKcal, @NonNull MaterialCardView cardPace,
+      @NonNull MaterialCardView cardWeek, @NonNull LinearLayout chipTarget, @NonNull View dotBell,
+      @NonNull MaterialCardView emptyRecent, @NonNull ImageView ivAvatar,
       @NonNull LinearLayout llRecentRows, @NonNull LinearLayout recentContainer,
       @NonNull RouteThumbView routeWeek, @NonNull SparklineView sparkKm,
       @NonNull SparklineView sparkPace, @NonNull TextView tvActivitiesAll,
@@ -118,6 +132,10 @@ public final class FragmentDashboardBinding implements ViewBinding {
     this.btnBell = btnBell;
     this.btnEmptyStart = btnEmptyStart;
     this.btnStartChallenge = btnStartChallenge;
+    this.cardDistance = cardDistance;
+    this.cardKcal = cardKcal;
+    this.cardPace = cardPace;
+    this.cardWeek = cardWeek;
     this.chipTarget = chipTarget;
     this.dotBell = dotBell;
     this.emptyRecent = emptyRecent;
@@ -189,6 +207,30 @@ public final class FragmentDashboardBinding implements ViewBinding {
       id = R.id.btnStartChallenge;
       MaterialButton btnStartChallenge = ViewBindings.findChildViewById(rootView, id);
       if (btnStartChallenge == null) {
+        break missingId;
+      }
+
+      id = R.id.cardDistance;
+      MaterialCardView cardDistance = ViewBindings.findChildViewById(rootView, id);
+      if (cardDistance == null) {
+        break missingId;
+      }
+
+      id = R.id.cardKcal;
+      MaterialCardView cardKcal = ViewBindings.findChildViewById(rootView, id);
+      if (cardKcal == null) {
+        break missingId;
+      }
+
+      id = R.id.cardPace;
+      MaterialCardView cardPace = ViewBindings.findChildViewById(rootView, id);
+      if (cardPace == null) {
+        break missingId;
+      }
+
+      id = R.id.cardWeek;
+      MaterialCardView cardWeek = ViewBindings.findChildViewById(rootView, id);
+      if (cardWeek == null) {
         break missingId;
       }
 
@@ -319,10 +361,10 @@ public final class FragmentDashboardBinding implements ViewBinding {
       }
 
       return new FragmentDashboardBinding((FrameLayout) rootView, barsKcal, btnBell, btnEmptyStart,
-          btnStartChallenge, chipTarget, dotBell, emptyRecent, ivAvatar, llRecentRows,
-          recentContainer, routeWeek, sparkKm, sparkPace, tvActivitiesAll, tvChallengeDesc,
-          tvChallengeTitle, tvKcal, tvKm, tvPace, tvStatsAll, tvSteps, tvTarget, tvTodayEmpty,
-          tvUsername, tvWeekSub);
+          btnStartChallenge, cardDistance, cardKcal, cardPace, cardWeek, chipTarget, dotBell,
+          emptyRecent, ivAvatar, llRecentRows, recentContainer, routeWeek, sparkKm, sparkPace,
+          tvActivitiesAll, tvChallengeDesc, tvChallengeTitle, tvKcal, tvKm, tvPace, tvStatsAll,
+          tvSteps, tvTarget, tvTodayEmpty, tvUsername, tvWeekSub);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

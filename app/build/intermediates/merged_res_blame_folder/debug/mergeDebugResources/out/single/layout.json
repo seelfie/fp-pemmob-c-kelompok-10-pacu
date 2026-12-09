@@ -60,10 +60,6 @@
         "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\mock_history.xml"
     },
     {
-        "merged": "com.example.pacu.app-mergeDebugResources-52:/layout/item_recent_run.xml",
-        "source": "com.example.pacu.app-main-55:/layout/item_recent_run.xml"
-    },
-    {
         "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-mergeDebugResources-52:\\layout\\activity_route_select.xml",
         "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\activity_route_select.xml"
     },
@@ -74,6 +70,10 @@
     {
         "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-mergeDebugResources-52:\\layout\\mock_dashboard.xml",
         "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\mock_dashboard.xml"
+    },
+    {
+        "merged": "com.example.pacu.app-mergeDebugResources-52:/layout/sheet_stat_detail.xml",
+        "source": "com.example.pacu.app-main-55:/layout/sheet_stat_detail.xml"
     },
     {
         "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-mergeDebugResources-52:\\layout\\activity_welcome.xml",
@@ -106,6 +106,10 @@
     {
         "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-mergeDebugResources-52:\\layout\\mock_stats.xml",
         "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\mock_stats.xml"
+    },
+    {
+        "merged": "com.example.pacu.app-mergeDebugResources-52:/layout/sheet_run_detail.xml",
+        "source": "com.example.pacu.app-main-55:/layout/sheet_run_detail.xml"
     },
     {
         "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-mergeDebugResources-52:\\layout\\activity_run_detail.xml",

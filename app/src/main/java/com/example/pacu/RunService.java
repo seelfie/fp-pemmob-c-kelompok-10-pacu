@@ -1,5 +1,10 @@
 package com.example.pacu;
 
+import android.Manifest;
+import android.content.pm.PackageManager;
+import android.os.Build;
+import android.util.Log;
+import androidx.core.content.ContextCompat;
 import android.app.Notification;
 import android.app.NotificationChannel;
 import android.app.NotificationManager;
@@ -46,7 +51,16 @@ public class RunService extends Service implements SensorEventListener {
     private final Handler handler = new Handler(Looper.getMainLooper());
     private final KalmanFilter kalman = new KalmanFilter(2.8f);
     private double lastLat = Double.NaN, lastLng = Double.NaN;
-    private long lastLocTime, lastStepMs;
+    private long lastLocTime, lastStepMs, lastMotionMs, lastGyroNs;
+    private boolean nativeSteps;
+    private long counterBaseline = -1;
+    private float rotationRate;
+    private boolean gyroAvailable;
+
+    private boolean canReadSteps() {
+        return Build.VERSION.SDK_INT < 29 || ContextCompat.checkSelfPermission(this,
+                Manifest.permission.ACTIVITY_RECOGNITION) == PackageManager.PERMISSION_GRANTED;
+    }
 
     private final Runnable timer = new Runnable() {
         @Override public void run() {
@@ -65,11 +79,15 @@ public class RunService extends Service implements SensorEventListener {
         if (ACTION_START.equals(action)) startRun();
         else if (ACTION_PAUSE.equals(action)) {
             RunTracker.paused = true;
+            counterBaseline = -1;
+            lastStepMs = lastMotionMs = 0;
             lastLat = Double.NaN;
             kalman.reset();
             RunTracker.notifyTick();
         } else if (ACTION_RESUME.equals(action)) {
             RunTracker.paused = false;
+            counterBaseline = -1;
+            lastStepMs = lastMotionMs = 0;
             lastLat = Double.NaN;
             kalman.reset();
             RunTracker.notifyTick();
@@ -78,9 +96,13 @@ public class RunService extends Service implements SensorEventListener {
     }
 
     private void startRun() {
+        if (RunTracker.running) return;
         createChannel();
-        ServiceCompat.startForeground(this, 1, buildNotification(),
-                ServiceInfo.FOREGROUND_SERVICE_TYPE_LOCATION);
+        int serviceType = ServiceInfo.FOREGROUND_SERVICE_TYPE_LOCATION;
+        if (Build.VERSION.SDK_INT >= 34 && canReadSteps()) {
+            serviceType |= ServiceInfo.FOREGROUND_SERVICE_TYPE_HEALTH;
+        }
+        ServiceCompat.startForeground(this, 1, buildNotification(), serviceType);
 
         RunTracker.running = true;
         RunTracker.paused = false;
@@ -93,8 +115,24 @@ public class RunService extends Service implements SensorEventListener {
         wakeLock.acquire(4 * 60 * 60 * 1000L);
 
         sm = (SensorManager) getSystemService(Context.SENSOR_SERVICE);
-        Sensor acc = sm.getDefaultSensor(Sensor.TYPE_ACCELEROMETER);
-        if (acc != null) sm.registerListener(this, acc, SensorManager.SENSOR_DELAY_GAME);
+        nativeSteps = false;
+        gyroAvailable = false;
+        counterBaseline = -1;
+        lastStepMs = lastMotionMs = lastGyroNs = 0;
+        rotationRate = 0;
+        if (sm != null) {
+            Sensor acc = sm.getDefaultSensor(Sensor.TYPE_ACCELEROMETER);
+            if (acc != null) sm.registerListener(this, acc, SensorManager.SENSOR_DELAY_GAME);
+            Sensor gyro = sm.getDefaultSensor(Sensor.TYPE_GYROSCOPE);
+            if (gyro != null) gyroAvailable = sm.registerListener(this, gyro, SensorManager.SENSOR_DELAY_GAME);
+            Sensor step = sm.getDefaultSensor(Sensor.TYPE_STEP_COUNTER);
+            if (step != null && canReadSteps()) {
+                try { nativeSteps = sm.registerListener(this, step, SensorManager.SENSOR_DELAY_NORMAL); }
+                catch (SecurityException ignored) { nativeSteps = false; }
+            }
+        }
+        Log.i("PACU_Sensors", "Step source: " + (nativeSteps ? "TYPE_STEP_COUNTER" : "accelerometer fallback")
+                + "; Gyroscope active: " + gyroAvailable);
 
         fused = LocationServices.getFusedLocationProviderClient(this);
         callback = new LocationCallback() {
@@ -121,7 +159,9 @@ public class RunService extends Service implements SensorEventListener {
         if (acc > maxAcc) return; // tolak fix GPS yang terlalu meleset
 
         // Jika GPS melaporkan diam dan tidak ada langkah terdeteksi saat akurasi sedang, tahan drift
-        boolean recentStep = (SystemClock.elapsedRealtime() - lastStepMs) < 3500;
+        long now = SystemClock.elapsedRealtime();
+        boolean recentStep = (lastStepMs > 0 && now - lastStepMs < 3500)
+                || (lastMotionMs > 0 && now - lastMotionMs < 3500);
         if (!Double.isNaN(lastLat) && l.hasSpeed() && l.getSpeed() < 0.45f && !recentStep && acc > 6f) {
             return;
         }
@@ -167,13 +207,46 @@ public class RunService extends Service implements SensorEventListener {
         }
     }
 
-    /** Deteksi langkah sederhana: hentakan percepatan melebihi ambang. */
+    /** Native counter is primary; accelerometer + gyro provide motion evidence and fallback. */
     @Override public void onSensorChanged(SensorEvent e) {
-        if (!RunTracker.running || RunTracker.paused) return;
-        float mag = (float) Math.sqrt(e.values[0] * e.values[0] + e.values[1] * e.values[1] + e.values[2] * e.values[2]);
-        float dyn = Math.abs(mag - SensorManager.GRAVITY_EARTH);
+        if (!RunTracker.running) return;
+        int type = e.sensor.getType();
         long now = SystemClock.elapsedRealtime();
-        if (dyn > 3.0f && now - lastStepMs > 300) { RunTracker.steps++; lastStepMs = now; }
+        if (type == Sensor.TYPE_STEP_COUNTER) {
+            long current = (long) e.values[0];
+            if (RunTracker.paused) { counterBaseline = -1; return; }
+            if (counterBaseline >= 0 && current >= counterBaseline) {
+                long delta = current - counterBaseline;
+                if (delta > 0) {
+                    RunTracker.steps += (int) Math.min(delta, Integer.MAX_VALUE - (long) RunTracker.steps);
+                    lastStepMs = now;
+                    RunTracker.notifyTick();
+                }
+            }
+            counterBaseline = current;
+            return;
+        }
+        if (RunTracker.paused || e.values.length < 3) return;
+        float mag = (float) Math.sqrt(e.values[0] * e.values[0]
+                + e.values[1] * e.values[1] + e.values[2] * e.values[2]);
+        if (type == Sensor.TYPE_GYROSCOPE) {
+            rotationRate = mag;
+            lastGyroNs = e.timestamp;
+            return;
+        }
+        if (type != Sensor.TYPE_ACCELEROMETER) return;
+        float dyn = Math.abs(mag - SensorManager.GRAVITY_EARTH);
+        // Heuristic: very fast phone rotation can cause false acceleration peaks.
+        boolean gyroFresh = gyroAvailable && lastGyroNs > 0
+                && Math.abs(e.timestamp - lastGyroNs) < 250_000_000L;
+        boolean excessiveRotation = gyroFresh && rotationRate > 6.0f;
+        if (dyn > 3.0f && !excessiveRotation && now - lastMotionMs > 300) {
+            lastMotionMs = now;
+            if (!nativeSteps) {
+                RunTracker.steps++;
+                lastStepMs = now;
+            }
+        }
     }
     @Override public void onAccuracyChanged(Sensor s, int a) { }
 

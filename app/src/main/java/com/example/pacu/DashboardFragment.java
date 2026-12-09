@@ -3,11 +3,16 @@ package com.example.pacu;
 import android.content.Context;
 import android.graphics.Paint;
 import android.os.Bundle;
+import android.view.Gravity;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.ImageView;
+import android.widget.LinearLayout;
+import android.widget.TextView;
 
+import androidx.activity.result.ActivityResultLauncher;
+import androidx.activity.result.contract.ActivityResultContracts;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.core.content.ContextCompat;
@@ -16,12 +21,14 @@ import androidx.fragment.app.Fragment;
 import androidx.lifecycle.ViewModelProvider;
 
 import com.bumptech.glide.Glide;
-import com.example.pacu.R;
 import com.example.pacu.databinding.FragmentDashboardBinding;
 import com.example.pacu.databinding.ItemRecentRunBinding;
+import com.example.pacu.databinding.SheetStatDetailBinding;
+import com.google.android.material.bottomsheet.BottomSheetDialog;
 import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 
 import java.text.NumberFormat;
+import java.time.LocalDate;
 import java.time.LocalTime;
 import java.time.format.TextStyle;
 import java.util.ArrayList;
@@ -36,6 +43,8 @@ public class DashboardFragment extends Fragment {
         void onStartRun();
         void onSeeAllStats();
         void onSeeAllActivities();
+        /** Foto profil ditekan. Default: buka tab Profil (sama dengan onSeeAllActivities). */
+        default void onOpenProfile() { onSeeAllActivities(); }
     }
 
     private static final String ARG_USERNAME = "username";
@@ -54,6 +63,13 @@ public class DashboardFragment extends Fragment {
     private Listener listener;
     private DailyChallenge challenge;
     private List<RunStats.RecordEvent> records = new ArrayList<>();
+    private DashboardViewModel.DashboardState lastState;
+    private RunDetailSheet pendingSheet;
+
+    /** Pemilih foto/video untuk tombol "+ Foto" di modal detail aktivitas. */
+    private final ActivityResultLauncher<String[]> pickMedia = registerForActivityResult(
+            new ActivityResultContracts.OpenMultipleDocuments(),
+            uris -> { if (pendingSheet != null && uris != null) pendingSheet.addMedia(uris); });
 
     @Override public void onAttach(@NonNull Context context) {
         super.onAttach(context);
@@ -79,6 +95,7 @@ public class DashboardFragment extends Fragment {
         b.tvStatsAll.setPaintFlags(b.tvStatsAll.getPaintFlags() | Paint.UNDERLINE_TEXT_FLAG);
         b.tvActivitiesAll.setPaintFlags(b.tvActivitiesAll.getPaintFlags() | Paint.UNDERLINE_TEXT_FLAG);
 
+        b.ivAvatar.setOnClickListener(v -> { if (listener != null) listener.onOpenProfile(); });
         b.btnBell.setOnClickListener(v -> showRecordsDialog());
         b.btnStartChallenge.setOnClickListener(v -> {
             if (challenge != null && listener != null) listener.onStartChallenge(challenge.targetMinutes);
@@ -87,11 +104,16 @@ public class DashboardFragment extends Fragment {
         b.tvStatsAll.setOnClickListener(v -> { if (listener != null) listener.onSeeAllStats(); });
         b.tvActivitiesAll.setOnClickListener(v -> { if (listener != null) listener.onSeeAllActivities(); });
 
+        b.cardDistance.setOnClickListener(v -> showStatSheet(0));
+        b.cardKcal.setOnClickListener(v -> showStatSheet(1));
+        b.cardPace.setOnClickListener(v -> showStatSheet(2));
+        b.cardWeek.setOnClickListener(v -> { if (listener != null) listener.onSeeAllActivities(); });
+
         DashboardViewModel vm = new ViewModelProvider(this).get(DashboardViewModel.class);
         vm.getState().observe(getViewLifecycleOwner(), this::render);
     }
 
-    /** Foto profil, atau avatar default (ikon orang) kalau belum ada foto. */
+    /** Foto profil, atau avatar default kalau belum ada foto. */
     private void bindAvatar(@Nullable String photoUrl) {
         ImageView iv = b.ivAvatar;
         if (photoUrl == null || photoUrl.trim().isEmpty()) {
@@ -107,8 +129,8 @@ public class DashboardFragment extends Fragment {
 
     private void render(DashboardViewModel.DashboardState s) {
         if (s == null || b == null) return;
+        lastState = s;
 
-        // header
         b.dotBell.setVisibility(s.records.isEmpty() ? View.GONE : View.VISIBLE);
         records = s.records;
 
@@ -155,8 +177,105 @@ public class DashboardFragment extends Fragment {
             row.tvKmRow.setText(Format.km(r.distanceKm()) + " km");
             row.tvDur.setText(Format.clock(r.durationSec));
             row.routeThumb.setRoute(r.polyline);
+            row.getRoot().setOnClickListener(v -> openRunDetail(r));
             b.llRecentRows.addView(row.getRoot());
         }
+    }
+
+    /* ------------------------ modal detail aktivitas ------------------------ */
+
+    private void openRunDetail(RunEntity r) {
+        List<RunEntity> all = lastState != null ? lastState.all : new ArrayList<RunEntity>();
+        RunDetailSheet sheet = new RunDetailSheet(this, r, all, sh -> {
+            pendingSheet = sh;
+            pickMedia.launch(new String[]{"image/*", "video/*"});
+        });
+        sheet.show();
+    }
+
+    /* -------------------------- modal detail statistik -------------------------- */
+
+    private void showStatSheet(int type) {
+        if (lastState == null) return;
+        DashboardViewModel.DashboardState s = lastState;
+        NumberFormat nf = NumberFormat.getInstance(Format.ID);
+
+        String title, value, caption, l1, v1, l2, v2;
+        double[] bars;
+        if (type == 0) {
+            title = "Jarak & Steps";
+            value = Format.km(s.today.km) + " km";
+            caption = nf.format(s.today.steps) + " langkah hari ini";
+            bars = s.weekKm;
+            double total = sum(s.weekKm);
+            l1 = "TOTAL 7 HARI"; v1 = Format.km(total) + " km";
+            l2 = "RATA-RATA / HARI"; v2 = Format.km(total / 7.0) + " km";
+        } else if (type == 1) {
+            title = "Kalori";
+            value = s.today.kcal + " kkal";
+            caption = "dibakar hari ini";
+            bars = s.weekKcal;
+            double total = sum(s.weekKcal);
+            l1 = "TOTAL 7 HARI"; v1 = Math.round(total) + " kkal";
+            l2 = "RATA-RATA / HARI"; v2 = Math.round(total / 7.0) + " kkal";
+        } else {
+            title = "Average Pace";
+            value = Format.pace(s.today.avgPaceSec) + " /km";
+            caption = "rata-rata hari ini (grafik: kecepatan)";
+            bars = new double[7];
+            double best = 0, sumPace = 0;
+            int cnt = 0;
+            for (int i = 0; i < 7; i++) {
+                double p = s.weekPace[i];
+                if (p > 0) {
+                    bars[i] = 3600.0 / p;
+                    sumPace += p;
+                    cnt++;
+                    if (best == 0 || p < best) best = p;
+                }
+            }
+            l1 = "TERCEPAT 7 HARI"; v1 = best > 0 ? Format.pace(best) + " /km" : "--";
+            l2 = "RATA-RATA 7 HARI"; v2 = cnt > 0 ? Format.pace(sumPace / cnt) + " /km" : "--";
+        }
+
+        Context ctx = requireContext();
+        BottomSheetDialog dlg = new BottomSheetDialog(ctx);
+        SheetStatDetailBinding sb = SheetStatDetailBinding.inflate(LayoutInflater.from(ctx));
+        dlg.setContentView(sb.getRoot());
+        RunDetailSheet.styleSheet(dlg);
+
+        sb.tvStatTitle.setText(title);
+        sb.tvStatValue.setText(value);
+        sb.tvStatCaption.setText(caption);
+        sb.tvTile1Label.setText(l1);
+        sb.tvTile1Value.setText(v1);
+        sb.tvTile2Label.setText(l2);
+        sb.tvTile2Value.setText(v2);
+        sb.miniBars.setValues(bars);
+
+        sb.llDays.removeAllViews();
+        for (int i = 0; i < 7; i++) {
+            TextView tv = new TextView(ctx);
+            tv.setLayoutParams(new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f));
+            tv.setGravity(Gravity.CENTER);
+            tv.setTextSize(10);
+            tv.setTextColor(ContextCompat.getColor(ctx, R.color.pacu_muted));
+            tv.setText(LocalDate.now().minusDays(6 - i).getDayOfWeek().getDisplayName(TextStyle.SHORT, Format.ID));
+            sb.llDays.addView(tv);
+        }
+
+        sb.btnStatClose.setOnClickListener(v -> dlg.dismiss());
+        sb.btnStatProgress.setOnClickListener(v -> {
+            dlg.dismiss();
+            if (listener != null) listener.onSeeAllStats();
+        });
+        dlg.show();
+    }
+
+    private static double sum(double[] a) {
+        double t = 0;
+        for (double v : a) t += v;
+        return t;
     }
 
     private double[] nonZero(double[] v) {
