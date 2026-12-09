@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="360dp"
+    android:height="44dp"
+    android:viewportWidth="360"
+    android:viewportHeight="44">
+
+    <!-- Pita navy yang memudar ke biru muda di kanan -->
+    <path android:pathData="M0,0 L360,0 L360,2 C300,4 236,30 120,38 L0,38 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="360"
+                android:endY="0"
+                android:startX="0"
+                android:startY="0"
+                android:type="linear">
+                <item android:color="#0B2545" android:offset="0.0" />
+                <item android:color="#13315C" android:offset="0.55" />
+                <item android:color="#DCE6F3" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Lengkung kuning -->
+    <path
+        android:fillColor="#FCCA46"
+        android:pathData="M110,37.4 C236,31 300,4 360,1.5 L360,8 C300,12 240,43 110,43 Z" />
+</vector>

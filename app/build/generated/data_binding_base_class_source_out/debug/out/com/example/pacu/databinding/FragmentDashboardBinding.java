@@ -4,10 +4,10 @@ package com.example.pacu.databinding;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.FrameLayout;
 import android.widget.ImageButton;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
-import android.widget.ScrollView;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -15,6 +15,7 @@ import androidx.viewbinding.ViewBinding;
 import androidx.viewbinding.ViewBindings;
 import com.example.pacu.MiniBarsView;
 import com.example.pacu.R;
+import com.example.pacu.RouteThumbView;
 import com.example.pacu.SparklineView;
 import com.google.android.material.button.MaterialButton;
 import com.google.android.material.card.MaterialCardView;
@@ -24,7 +25,7 @@ import java.lang.String;
 
 public final class FragmentDashboardBinding implements ViewBinding {
   @NonNull
-  private final ScrollView rootView;
+  private final FrameLayout rootView;
 
   @NonNull
   public final MiniBarsView barsKcal;
@@ -55,6 +56,9 @@ public final class FragmentDashboardBinding implements ViewBinding {
 
   @NonNull
   public final LinearLayout recentContainer;
+
+  @NonNull
+  public final RouteThumbView routeWeek;
 
   @NonNull
   public final SparklineView sparkKm;
@@ -98,17 +102,17 @@ public final class FragmentDashboardBinding implements ViewBinding {
   @NonNull
   public final TextView tvWeekSub;
 
-  private FragmentDashboardBinding(@NonNull ScrollView rootView, @NonNull MiniBarsView barsKcal,
+  private FragmentDashboardBinding(@NonNull FrameLayout rootView, @NonNull MiniBarsView barsKcal,
       @NonNull ImageButton btnBell, @NonNull MaterialButton btnEmptyStart,
       @NonNull MaterialButton btnStartChallenge, @NonNull LinearLayout chipTarget,
       @NonNull View dotBell, @NonNull MaterialCardView emptyRecent, @NonNull ImageView ivAvatar,
       @NonNull LinearLayout llRecentRows, @NonNull LinearLayout recentContainer,
-      @NonNull SparklineView sparkKm, @NonNull SparklineView sparkPace,
-      @NonNull TextView tvActivitiesAll, @NonNull TextView tvChallengeDesc,
-      @NonNull TextView tvChallengeTitle, @NonNull TextView tvKcal, @NonNull TextView tvKm,
-      @NonNull TextView tvPace, @NonNull TextView tvStatsAll, @NonNull TextView tvSteps,
-      @NonNull TextView tvTarget, @NonNull TextView tvTodayEmpty, @NonNull TextView tvUsername,
-      @NonNull TextView tvWeekSub) {
+      @NonNull RouteThumbView routeWeek, @NonNull SparklineView sparkKm,
+      @NonNull SparklineView sparkPace, @NonNull TextView tvActivitiesAll,
+      @NonNull TextView tvChallengeDesc, @NonNull TextView tvChallengeTitle,
+      @NonNull TextView tvKcal, @NonNull TextView tvKm, @NonNull TextView tvPace,
+      @NonNull TextView tvStatsAll, @NonNull TextView tvSteps, @NonNull TextView tvTarget,
+      @NonNull TextView tvTodayEmpty, @NonNull TextView tvUsername, @NonNull TextView tvWeekSub) {
     this.rootView = rootView;
     this.barsKcal = barsKcal;
     this.btnBell = btnBell;
@@ -120,6 +124,7 @@ public final class FragmentDashboardBinding implements ViewBinding {
     this.ivAvatar = ivAvatar;
     this.llRecentRows = llRecentRows;
     this.recentContainer = recentContainer;
+    this.routeWeek = routeWeek;
     this.sparkKm = sparkKm;
     this.sparkPace = sparkPace;
     this.tvActivitiesAll = tvActivitiesAll;
@@ -138,7 +143,7 @@ public final class FragmentDashboardBinding implements ViewBinding {
 
   @Override
   @NonNull
-  public ScrollView getRoot() {
+  public FrameLayout getRoot() {
     return rootView;
   }
 
@@ -220,6 +225,12 @@ public final class FragmentDashboardBinding implements ViewBinding {
       id = R.id.recentContainer;
       LinearLayout recentContainer = ViewBindings.findChildViewById(rootView, id);
       if (recentContainer == null) {
+        break missingId;
+      }
+
+      id = R.id.routeWeek;
+      RouteThumbView routeWeek = ViewBindings.findChildViewById(rootView, id);
+      if (routeWeek == null) {
         break missingId;
       }
 
@@ -307,10 +318,11 @@ public final class FragmentDashboardBinding implements ViewBinding {
         break missingId;
       }
 
-      return new FragmentDashboardBinding((ScrollView) rootView, barsKcal, btnBell, btnEmptyStart,
+      return new FragmentDashboardBinding((FrameLayout) rootView, barsKcal, btnBell, btnEmptyStart,
           btnStartChallenge, chipTarget, dotBell, emptyRecent, ivAvatar, llRecentRows,
-          recentContainer, sparkKm, sparkPace, tvActivitiesAll, tvChallengeDesc, tvChallengeTitle,
-          tvKcal, tvKm, tvPace, tvStatsAll, tvSteps, tvTarget, tvTodayEmpty, tvUsername, tvWeekSub);
+          recentContainer, routeWeek, sparkKm, sparkPace, tvActivitiesAll, tvChallengeDesc,
+          tvChallengeTitle, tvKcal, tvKm, tvPace, tvStatsAll, tvSteps, tvTarget, tvTodayEmpty,
+          tvUsername, tvWeekSub);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

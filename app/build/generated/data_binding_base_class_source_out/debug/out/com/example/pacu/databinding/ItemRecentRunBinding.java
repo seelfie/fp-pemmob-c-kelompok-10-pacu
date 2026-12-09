@@ -10,6 +10,7 @@ import androidx.annotation.Nullable;
 import androidx.viewbinding.ViewBinding;
 import androidx.viewbinding.ViewBindings;
 import com.example.pacu.R;
+import com.example.pacu.RouteThumbView;
 import com.google.android.material.card.MaterialCardView;
 import java.lang.NullPointerException;
 import java.lang.Override;
@@ -18,6 +19,9 @@ import java.lang.String;
 public final class ItemRecentRunBinding implements ViewBinding {
   @NonNull
   private final MaterialCardView rootView;
+
+  @NonNull
+  public final RouteThumbView routeThumb;
 
   @NonNull
   public final TextView tvDur;
@@ -31,9 +35,11 @@ public final class ItemRecentRunBinding implements ViewBinding {
   @NonNull
   public final TextView tvWhen;
 
-  private ItemRecentRunBinding(@NonNull MaterialCardView rootView, @NonNull TextView tvDur,
-      @NonNull TextView tvKmRow, @NonNull TextView tvTitle, @NonNull TextView tvWhen) {
+  private ItemRecentRunBinding(@NonNull MaterialCardView rootView,
+      @NonNull RouteThumbView routeThumb, @NonNull TextView tvDur, @NonNull TextView tvKmRow,
+      @NonNull TextView tvTitle, @NonNull TextView tvWhen) {
     this.rootView = rootView;
+    this.routeThumb = routeThumb;
     this.tvDur = tvDur;
     this.tvKmRow = tvKmRow;
     this.tvTitle = tvTitle;
@@ -67,6 +73,12 @@ public final class ItemRecentRunBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
+      id = R.id.routeThumb;
+      RouteThumbView routeThumb = ViewBindings.findChildViewById(rootView, id);
+      if (routeThumb == null) {
+        break missingId;
+      }
+
       id = R.id.tvDur;
       TextView tvDur = ViewBindings.findChildViewById(rootView, id);
       if (tvDur == null) {
@@ -91,7 +103,8 @@ public final class ItemRecentRunBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ItemRecentRunBinding((MaterialCardView) rootView, tvDur, tvKmRow, tvTitle, tvWhen);
+      return new ItemRecentRunBinding((MaterialCardView) rootView, routeThumb, tvDur, tvKmRow,
+          tvTitle, tvWhen);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

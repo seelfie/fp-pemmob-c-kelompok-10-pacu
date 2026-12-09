@@ -4,7 +4,7 @@
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:layout_marginTop="8dp"
-    app:cardBackgroundColor="#F2FFFFFF"
+    app:cardBackgroundColor="@android:color/white"
     app:cardCornerRadius="14dp"
     app:cardElevation="2dp"
     app:strokeWidth="0dp">
@@ -17,18 +17,16 @@
         android:padding="8dp">
 
         <com.google.android.material.card.MaterialCardView
-            android:layout_width="60dp"
-            android:layout_height="46dp"
+            android:layout_width="70dp"
+            android:layout_height="44dp"
             app:cardCornerRadius="8dp"
             app:cardElevation="0dp"
             app:strokeWidth="0dp">
 
-            <ImageView
+            <com.example.pacu.RouteThumbView
+                android:id="@+id/routeThumb"
                 android:layout_width="match_parent"
-                android:layout_height="match_parent"
-                android:contentDescription="Rute"
-                android:scaleType="centerCrop"
-                android:src="@drawable/mock_route" />
+                android:layout_height="match_parent" />
         </com.google.android.material.card.MaterialCardView>
 
         <LinearLayout
@@ -45,8 +43,8 @@
                 android:ellipsize="end"
                 android:maxLines="1"
                 android:textColor="@color/pacu_navy"
-                android:textSize="12sp"
-                android:textStyle="bold|italic" />
+                android:textSize="13sp"
+                android:textStyle="bold" />
 
             <TextView
                 android:id="@+id/tvWhen"
@@ -63,17 +61,26 @@
             android:layout_marginEnd="8dp"
             android:background="@color/pacu_gray" />
 
-        <TextView
-            android:id="@+id/tvKmRow"
+        <LinearLayout
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:drawableStart="@drawable/ic_location"
-            android:drawablePadding="3dp"
-            android:drawableTint="@color/pacu_navy"
             android:gravity="center_vertical"
-            android:textColor="@color/pacu_navy"
-            android:textSize="11sp"
-            android:textStyle="bold" />
+            android:orientation="horizontal">
+            <ImageView
+                android:layout_width="14dp"
+                android:layout_height="14dp"
+                android:src="@drawable/ic_location"
+                android:tint="@color/pacu_navy" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:id="@+id/tvKmRow"
+                android:gravity="center_vertical"
+                android:textColor="@color/pacu_navy"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+        </LinearLayout>
 
         <View
             android:layout_width="1dp"
@@ -82,16 +89,25 @@
             android:layout_marginEnd="8dp"
             android:background="@color/pacu_gray" />
 
-        <TextView
-            android:id="@+id/tvDur"
+        <LinearLayout
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:drawableStart="@drawable/ic_timer"
-            android:drawablePadding="3dp"
-            android:drawableTint="@color/pacu_navy"
             android:gravity="center_vertical"
-            android:textColor="@color/pacu_navy"
-            android:textSize="11sp"
-            android:textStyle="bold" />
+            android:orientation="horizontal">
+            <ImageView
+                android:layout_width="14dp"
+                android:layout_height="14dp"
+                android:src="@drawable/ic_timer"
+                android:tint="@color/pacu_navy" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:id="@+id/tvDur"
+                android:gravity="center_vertical"
+                android:textColor="@color/pacu_navy"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+        </LinearLayout>
     </LinearLayout>
 </com.google.android.material.card.MaterialCardView>

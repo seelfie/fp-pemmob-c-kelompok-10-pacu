@@ -4,8 +4,8 @@ package com.example.pacu.databinding;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.FrameLayout;
 import android.widget.LinearLayout;
-import android.widget.ScrollView;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -19,7 +19,7 @@ import java.lang.String;
 
 public final class FragmentProgressBinding implements ViewBinding {
   @NonNull
-  private final ScrollView rootView;
+  private final FrameLayout rootView;
 
   @NonNull
   public final DailyKmChartView chart;
@@ -48,7 +48,7 @@ public final class FragmentProgressBinding implements ViewBinding {
   @NonNull
   public final TextView tvTime;
 
-  private FragmentProgressBinding(@NonNull ScrollView rootView, @NonNull DailyKmChartView chart,
+  private FragmentProgressBinding(@NonNull FrameLayout rootView, @NonNull DailyKmChartView chart,
       @NonNull LinearLayout llRecords, @NonNull TextView tvChartEmpty, @NonNull TextView tvCount,
       @NonNull TextView tvDistance, @NonNull TextView tvMonth, @NonNull TextView tvRecordsEmpty,
       @NonNull TextView tvSelected, @NonNull TextView tvTime) {
@@ -66,7 +66,7 @@ public final class FragmentProgressBinding implements ViewBinding {
 
   @Override
   @NonNull
-  public ScrollView getRoot() {
+  public FrameLayout getRoot() {
     return rootView;
   }
 
@@ -145,7 +145,7 @@ public final class FragmentProgressBinding implements ViewBinding {
         break missingId;
       }
 
-      return new FragmentProgressBinding((ScrollView) rootView, chart, llRecords, tvChartEmpty,
+      return new FragmentProgressBinding((FrameLayout) rootView, chart, llRecords, tvChartEmpty,
           tvCount, tvDistance, tvMonth, tvRecordsEmpty, tvSelected, tvTime);
     }
     String missingId = rootView.getResources().getResourceName(id);

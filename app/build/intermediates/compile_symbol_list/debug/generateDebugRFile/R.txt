@@ -25,6 +25,7 @@ int drawable bg_circle_gray 0x0
 int drawable bg_circle_soft 0x0
 int drawable bg_circle_yellow 0x0
 int drawable bg_daftar_masuk 0x0
+int drawable bg_fade_left 0x0
 int drawable bg_form_daftar_masuk 0x0
 int drawable bg_panel_run 0x0
 int drawable bg_pill_light 0x0
@@ -48,6 +49,7 @@ int drawable ic_arrow_forward 0x0
 int drawable ic_auto_awesome 0x0
 int drawable ic_avatar_default 0x0
 int drawable ic_bolt 0x0
+int drawable ic_challenge_banner 0x0
 int drawable ic_chart 0x0
 int drawable ic_dashboard 0x0
 int drawable ic_delete 0x0
@@ -79,6 +81,7 @@ int drawable ic_rotate_right 0x0
 int drawable ic_run 0x0
 int drawable ic_search 0x0
 int drawable ic_share 0x0
+int drawable ic_tag_swoosh 0x0
 int drawable ic_timer 0x0
 int drawable ic_trending_up 0x0
 int drawable ic_weight 0x0
@@ -173,6 +176,8 @@ int id pager 0x0
 int id panelWrap 0x0
 int id recentContainer 0x0
 int id route 0x0
+int id routeThumb 0x0
+int id routeWeek 0x0
 int id rowFeeling 0x0
 int id rowMapType 0x0
 int id rowMedia 0x0

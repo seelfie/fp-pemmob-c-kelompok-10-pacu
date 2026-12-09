@@ -1,474 +1,494 @@
 [
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_activity_route_select.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\activity_route_select.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable-nodpi_bg_watercolor.jpg.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable-nodpi\\bg_watercolor.jpg"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_layers.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_layers.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_fade_left.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_fade_left.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_dot_active.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\dot_active.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\menu_bottom_nav.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\menu\\bottom_nav.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable-nodpi_bg_daftar_masuk.jpg.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable-nodpi\\bg_daftar_masuk.jpg"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_pill_white_border.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_pill_white_border.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_lock.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_lock.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable-nodpi_slide_3.jpg.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable-nodpi\\slide_3.jpg"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_row.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_row.xml"
     },
     {
-        "merged": "com.example.pacu.app-debug-53:/drawable-nodpi_pacu_runner_3.png.flat",
-        "source": "com.example.pacu.app-main-55:/drawable-nodpi/pacu_runner_3.png"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_delete.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_delete.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_item_place_suggestion.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\item_place_suggestion.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable-nodpi_bg_run_menu.jpg.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable-nodpi\\bg_run_menu.jpg"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_avatar_default.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_avatar_default.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_mock_stats.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\mock_stats.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_pill_light.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_pill_light.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_person_outline.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_person_outline.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_item_recent_run.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\item_recent_run.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_location.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_location.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_arrow_back.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_arrow_back.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_mock_history.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\mock_history.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_fragment_run.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\fragment_run.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_record_first.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_record_first.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable-nodpi_logo_pacu.png.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable-nodpi\\logo_pacu.png"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_add.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_add.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_sheet_handle.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_sheet_handle.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_mood.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_mood.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_search.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_search.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable-nodpi_pacu_runner_0.png.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable-nodpi\\pacu_runner_0.png"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_circle_yellow.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_circle_yellow.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_activity_forgot_password.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\activity_forgot_password.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_activity_main.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\activity_main.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable-nodpi_pacu_runner_7.png.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable-nodpi\\pacu_runner_7.png"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_auto_awesome.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_auto_awesome.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_mock_map.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\mock_map.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_label.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_label.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\color_nav_item.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\color\\nav_item.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_activity_crop_avatar.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\activity_crop_avatar.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_card_round.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_card_round.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_activity_forgot_password.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\activity_forgot_password.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_email.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_email.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_home.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_home.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable-nodpi_pacu_splash_original.png.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable-nodpi\\pacu_splash_original.png"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_flag.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_flag.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_fragment_profile.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\fragment_profile.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_badge_red.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_badge_red.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_fragment_dashboard.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\fragment_dashboard.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_item_onboarding.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\item_onboarding.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable-nodpi_slide_2.jpg.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable-nodpi\\slide_2.jpg"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_play.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_play.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_btn_dark.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_btn_dark.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_pause.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_pause.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable-nodpi_pacu_runner_5.png.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable-nodpi\\pacu_runner_5.png"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_activity_save_run.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\activity_save_run.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_location_pin.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_location_pin.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_bottom_sheet.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_bottom_sheet.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_tag_swoosh.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_tag_swoosh.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_ring.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_ring.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_play.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_play.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_item_record.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\item_record.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_mock_route.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\mock_route.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_run.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_run.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_mock_dashboard.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\mock_dashboard.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_chart.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_chart.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_ring.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_ring.xml"
     },
     {
-        "merged": "com.example.pacu.app-debug-53:/drawable-nodpi_pacu_splash_base.png.flat",
-        "source": "com.example.pacu.app-main-55:/drawable-nodpi/pacu_splash_base.png"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\mipmap-anydpi-v26\\ic_launcher.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_share.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_share.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_arrow_forward.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_arrow_forward.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable-nodpi_bg_run_menu.jpg.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable-nodpi\\bg_run_menu.jpg"
+        "merged": "com.example.pacu.app-debug-53:/layout_item_recent_run.xml.flat",
+        "source": "com.example.pacu.app-main-55:/layout/item_recent_run.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_btn_dark.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_btn_dark.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_avatar_default.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_avatar_default.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_add.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_add.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_chart.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_chart.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_activity_edit_profile.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\activity_edit_profile.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_record.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_record.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_location_pin.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_location_pin.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_bar.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_bar.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_chip.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_chip.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_history.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_history.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_row_setting.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\row_setting.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_runner_placeholder.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\runner_placeholder.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_mock_stats.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\mock_stats.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_weight.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_weight.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\color_nav_item.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\color\\nav_item.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_remove.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_remove.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_lock.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_lock.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_person.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_person.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_activity_run_detail.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\activity_run_detail.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable-nodpi_pacu_runner_2.png.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable-nodpi\\pacu_runner_2.png"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_explore.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_explore.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_share.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_share.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_activity_run.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\activity_run.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_pill_light.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_pill_light.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_stat_cell.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_stat_cell.xml"
+        "merged": "com.example.pacu.app-debug-53:/drawable_ic_challenge_banner.xml.flat",
+        "source": "com.example.pacu.app-main-55:/drawable/ic_challenge_banner.xml"
     },
     {
-        "merged": "com.example.pacu.app-debug-53:/drawable-nodpi_pacu_runner_1.png.flat",
-        "source": "com.example.pacu.app-main-55:/drawable-nodpi/pacu_runner_1.png"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_item_record.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\item_record.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_item_run.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\item_run.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_item_place_suggestion.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\item_place_suggestion.xml"
     },
     {
-        "merged": "com.example.pacu.app-debug-53:/drawable-nodpi_pacu_runner_4.png.flat",
-        "source": "com.example.pacu.app-main-55:/drawable-nodpi/pacu_runner_4.png"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable-nodpi_pacu_runner_3.png.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable-nodpi\\pacu_runner_3.png"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_rotate_right.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_rotate_right.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_arrow_back.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_arrow_back.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_circle_gray.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_circle_gray.xml"
+        "merged": "com.example.pacu.app-debug-53:/layout_fragment_dashboard.xml.flat",
+        "source": "com.example.pacu.app-main-55:/layout/fragment_dashboard.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_mock_dashboard.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\mock_dashboard.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_stat_cell.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_stat_cell.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_tag_navy.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_tag_navy.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_panel_run.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_panel_run.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable-nodpi_slide_2.jpg.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable-nodpi\\slide_2.jpg"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_dot_inactive.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\dot_inactive.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_my_location.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_my_location.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_trending_up.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_trending_up.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_activity_onboarding.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\activity_onboarding.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_circle_soft.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_circle_soft.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_fire.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_fire.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_home.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_home.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_fragment_progress.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\fragment_progress.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_timer.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_timer.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_email.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_email.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_row_setting.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\row_setting.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_trending_up.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_trending_up.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_auto_awesome.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_auto_awesome.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_circle_soft.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_circle_soft.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\activity_login.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_activity_login.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\activity_login.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_fire.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_fire.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable-nodpi_logo.png.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable-nodpi\\logo.png"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_item_onboarding.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\item_onboarding.xml"
     },
     {
-        "merged": "com.example.pacu.app-debug-53:/drawable-nodpi_pacu_runner_0.png.flat",
-        "source": "com.example.pacu.app-main-55:/drawable-nodpi/pacu_runner_0.png"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_item_recent_run.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\item_recent_run.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_mock_map.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\mock_map.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable-nodpi_pacu_runner_4.png.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable-nodpi\\pacu_runner_4.png"
     },
     {
-        "merged": "com.example.pacu.app-debug-53:/drawable-nodpi_pacu_runner_7.png.flat",
-        "source": "com.example.pacu.app-main-55:/drawable-nodpi/pacu_runner_7.png"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_my_location.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_my_location.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable-nodpi_bg_watercolor.jpg.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable-nodpi\\bg_watercolor.jpg"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_fragment_run.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\fragment_run.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_card_round.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_card_round.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_rotate_right.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_rotate_right.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_map.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_map.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_notifications.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_notifications.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_mock_route.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\mock_route.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_pill_white_border.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_pill_white_border.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_dashboard.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_dashboard.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_tag_navy.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_tag_navy.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_photo.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_photo.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_edit.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_edit.xml"
     },
     {
-        "merged": "com.example.pacu.app-debug-53:/drawable-nodpi_pacu_runner_6.png.flat",
-        "source": "com.example.pacu.app-main-55:/drawable-nodpi/pacu_runner_6.png"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable-nodpi_slide_3.jpg.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable-nodpi\\slide_3.jpg"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_notifications.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_notifications.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_top_curve.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_top_curve.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_dot_inactive.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\dot_inactive.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_chip.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_chip.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_mock_history.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\mock_history.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_badge_yellow.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_badge_yellow.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_panel_run.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_panel_run.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_fragment_progress.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\fragment_progress.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_top_curve.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_top_curve.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable-nodpi_logo.png.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable-nodpi\\logo.png"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable-nodpi_ic_launcher_foreground.png.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable-nodpi\\ic_launcher_foreground.png"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_bolt.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_bolt.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_activity_register.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\activity_register.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_photo.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_photo.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_pill_navy.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_pill_navy.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_dashboard.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_dashboard.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_row.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_row.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_item_run.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\item_run.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_bar.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_bar.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_activity_welcome.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\activity_welcome.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_activity_welcome.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\activity_welcome.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable-nodpi_bg_form_daftar_masuk.jpg.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable-nodpi\\bg_form_daftar_masuk.jpg"
     },
     {
-        "merged": "com.example.pacu.app-debug-53:/drawable-nodpi_pacu_runner_2.png.flat",
-        "source": "com.example.pacu.app-main-55:/drawable-nodpi/pacu_runner_2.png"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_circle_gray.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_circle_gray.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_activity_splash.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\activity_splash.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_badge_red.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_badge_red.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\mipmap-anydpi-v26\\ic_launcher.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_layers.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_layers.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable-nodpi_bg_daftar_masuk.jpg.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable-nodpi\\bg_daftar_masuk.jpg"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_pill_navy.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_pill_navy.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable-nodpi_slide_4.jpg.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable-nodpi\\slide_4.jpg"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_activity_edit_profile.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\activity_edit_profile.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_delete.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_delete.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable-nodpi_pacu_runner_1.png.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable-nodpi\\pacu_runner_1.png"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_arrow_forward.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_arrow_forward.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_dot_active.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\dot_active.xml"
     },
     {
-        "merged": "com.example.pacu.app-debug-53:/drawable-nodpi_pacu_runner_5.png.flat",
-        "source": "com.example.pacu.app-main-55:/drawable-nodpi/pacu_runner_5.png"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\activity_main.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_person_outline.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_person_outline.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_activity_save_run.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\activity_save_run.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_mood.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_mood.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_bottom_sheet.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_bottom_sheet.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable-nodpi_slide_1.jpg.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable-nodpi\\slide_1.jpg"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_activity_crop_avatar.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\activity_crop_avatar.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_bolt.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_bolt.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_circle_yellow.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_circle_yellow.xml"
     },
     {
-        "merged": "com.example.pacu.app-debug-53:/drawable-nodpi_pacu_splash_original.png.flat",
-        "source": "com.example.pacu.app-main-55:/drawable-nodpi/pacu_splash_original.png"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_more.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_more.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_timer.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_timer.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_flag.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_flag.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_badge_yellow.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_badge_yellow.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_pause.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_pause.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_location.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_location.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_search.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_search.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_record.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_record.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_map.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_map.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_weight.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_weight.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable-nodpi_slide_1.jpg.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable-nodpi\\slide_1.jpg"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_explore.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_explore.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable-nodpi_bg_form_daftar_masuk.jpg.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable-nodpi\\bg_form_daftar_masuk.jpg"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable-nodpi_pacu_runner_6.png.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable-nodpi\\pacu_runner_6.png"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_runner_placeholder.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\runner_placeholder.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_activity_run.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\activity_run.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_edit.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_edit.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_sheet_handle.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_sheet_handle.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_person.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_person.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\menu_bottom_nav.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\menu\\bottom_nav.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_fragment_dashboard.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\fragment_dashboard.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable-nodpi_logo_pacu.png.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable-nodpi\\logo_pacu.png"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_activity_terms.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\activity_terms.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_run.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_run.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_more.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_more.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_activity_terms.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\activity_terms.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_bg_record_first.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\bg_record_first.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_activity_register.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\activity_register.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_history.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_history.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\activity_splash.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_remove.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_remove.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable-nodpi_slide_4.jpg.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable-nodpi\\slide_4.jpg"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_fragment_profile.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\fragment_profile.xml"
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable-nodpi_pacu_splash_base.png.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable-nodpi\\pacu_splash_base.png"
+    },
+    {
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable-nodpi_ic_launcher_foreground.png.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable-nodpi\\ic_launcher_foreground.png"
+    },
+    {
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_activity_run_detail.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\activity_run_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_activity_route_select.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\activity_route_select.xml"
+    },
+    {
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\layout_activity_onboarding.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\layout\\activity_onboarding.xml"
+    },
+    {
+        "merged": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-debug-53:\\drawable_ic_label.xml.flat",
+        "source": "C:\\Users\\SILFI\\.gradle\\daemon\\9.6.0\\com.example.pacu.app-main-55:\\drawable\\ic_label.xml"
     }
 ]

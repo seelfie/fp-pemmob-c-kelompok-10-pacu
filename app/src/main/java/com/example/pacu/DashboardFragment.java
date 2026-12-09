@@ -73,6 +73,7 @@ public class DashboardFragment extends Fragment {
         String username = args != null ? args.getString(ARG_USERNAME, "") : "";
         String photo = args != null ? args.getString(ARG_PHOTO) : null;
         b.tvUsername.setText(username);
+        b.routeWeek.setMapStyle(true);
         bindAvatar(photo);
 
         b.tvStatsAll.setPaintFlags(b.tvStatsAll.getPaintFlags() | Paint.UNDERLINE_TEXT_FLAG);
@@ -142,6 +143,7 @@ public class DashboardFragment extends Fragment {
         b.emptyRecent.setVisibility(empty ? View.VISIBLE : View.GONE);
         b.recentContainer.setVisibility(!empty && !s.recent.isEmpty() ? View.VISIBLE : View.GONE);
         b.tvWeekSub.setText(s.week.count + " aktivitas • " + Format.km(s.week.km) + " km");
+        b.routeWeek.setRoute(s.recent.isEmpty() ? null : s.recent.get(0).polyline);
         b.llRecentRows.removeAllViews();
         LayoutInflater inflater = LayoutInflater.from(requireContext());
         for (RunEntity r : s.recent) {
@@ -152,6 +154,7 @@ public class DashboardFragment extends Fragment {
             row.tvWhen.setText(day + " • " + String.format(Locale.US, "%02d.%02d", t.getHour(), t.getMinute()));
             row.tvKmRow.setText(Format.km(r.distanceKm()) + " km");
             row.tvDur.setText(Format.clock(r.durationSec));
+            row.routeThumb.setRoute(r.polyline);
             b.llRecentRows.addView(row.getRoot());
         }
     }

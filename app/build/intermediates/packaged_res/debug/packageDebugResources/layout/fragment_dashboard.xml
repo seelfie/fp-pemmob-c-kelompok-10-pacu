@@ -1,163 +1,193 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:clipToPadding="false"
-    android:fillViewport="true">
+    android:layout_height="match_parent">
 
-    <LinearLayout
+    <!-- Latar watercolor + kurva kiri atas, sama seperti tab lain -->
+    <ImageView
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="vertical"
-        android:paddingStart="16dp"
-        android:paddingTop="28dp"
-        android:paddingEnd="16dp"
-        android:paddingBottom="16dp">
+        android:layout_height="match_parent"
+        android:importantForAccessibility="no"
+        android:scaleType="centerCrop"
+        android:src="@drawable/bg_watercolor" />
 
-        <!-- Top bar: avatar | sapaan | notifikasi -->
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|start"
+        android:importantForAccessibility="no"
+        android:minWidth="130dp"
+        android:minHeight="100dp"
+        android:scaleType="fitXY"
+        android:src="@drawable/bg_top_curve" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:fillViewport="true">
+
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:gravity="center_vertical"
-            android:orientation="horizontal">
+            android:orientation="vertical"
+            android:paddingStart="16dp"
+            android:paddingTop="12dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="16dp">
 
-            <ImageView
-                android:id="@+id/ivAvatar"
-                android:layout_width="44dp"
-                android:layout_height="44dp"
-                android:background="@drawable/bg_circle_gray"
-                android:clipToOutline="true"
-                android:contentDescription="Foto profil"
-                android:scaleType="centerCrop" />
-
-            <View
-                android:layout_width="1dp"
-                android:layout_height="28dp"
-                android:layout_marginStart="12dp"
-                android:layout_marginEnd="12dp"
-                android:background="@color/pacu_gray" />
-
-            <LinearLayout
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:orientation="vertical">
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Selamat datang"
-                    android:textColor="@color/pacu_muted"
-                    android:textSize="11sp" />
-
-                <TextView
-                    android:id="@+id/tvUsername"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:ellipsize="end"
-                    android:maxLines="1"
-                    android:textColor="@color/pacu_navy"
-                    android:textSize="17sp"
-                    android:textStyle="bold" />
-            </LinearLayout>
-
-            <View
-                android:layout_width="1dp"
-                android:layout_height="28dp"
-                android:layout_marginStart="8dp"
-                android:background="@color/pacu_gray" />
-
-            <FrameLayout
-                android:layout_width="48dp"
-                android:layout_height="48dp">
-
-                <ImageButton
-                    android:id="@+id/btnBell"
-                    android:layout_width="48dp"
-                    android:layout_height="48dp"
-                    android:background="?attr/selectableItemBackgroundBorderless"
-                    android:contentDescription="Notifikasi rekor"
-                    android:src="@drawable/ic_notifications"
-                    android:tint="@color/pacu_navy" />
-
-                <View
-                    android:id="@+id/dotBell"
-                    android:layout_width="9dp"
-                    android:layout_height="9dp"
-                    android:layout_gravity="top|end"
-                    android:layout_marginTop="11dp"
-                    android:layout_marginEnd="12dp"
-                    android:background="@drawable/bg_circle_yellow"
-                    android:visibility="gone" />
-            </FrameLayout>
-        </LinearLayout>
-
-        <!-- Daily Challenge -->
-        <com.google.android.material.card.MaterialCardView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="14dp"
-            app:cardBackgroundColor="#F2FFFFFF"
-            app:cardCornerRadius="20dp"
-            app:cardElevation="2dp"
-            app:strokeWidth="0dp">
-
-            <FrameLayout
+            <!-- Top bar (kapsul): avatar | sapaan | notifikasi -->
+            <com.google.android.material.card.MaterialCardView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:minHeight="176dp">
-
-                <ImageView
-                    android:layout_width="130dp"
-                    android:layout_height="150dp"
-                    android:layout_gravity="end|bottom"
-                    android:contentDescription="Ilustrasi pelari"
-                    android:scaleType="fitEnd"
-                    android:src="@drawable/runner_placeholder" />
+                app:cardBackgroundColor="@android:color/white"
+                app:cardCornerRadius="30dp"
+                app:cardElevation="2dp"
+                app:strokeWidth="0dp">
 
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginEnd="104dp"
-                    android:orientation="vertical">
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:padding="8dp">
 
-                    <TextView
-                        android:layout_width="wrap_content"
+                    <ImageView
+                        android:id="@+id/ivAvatar"
+                        android:layout_width="44dp"
+                        android:layout_height="44dp"
+                        android:background="@drawable/bg_circle_gray"
+                        android:clipToOutline="true"
+                        android:contentDescription="Foto profil"
+                        android:scaleType="centerCrop" />
+
+                    <View
+                        android:layout_width="1dp"
+                        android:layout_height="28dp"
+                        android:layout_marginStart="12dp"
+                        android:layout_marginEnd="12dp"
+                        android:background="@color/pacu_gray" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
                         android:layout_height="wrap_content"
-                        android:background="@drawable/bg_tag_navy"
-                        android:paddingStart="14dp"
-                        android:paddingTop="6dp"
-                        android:paddingEnd="22dp"
-                        android:paddingBottom="6dp"
-                        android:text="Daily Challenge"
-                        android:textColor="@android:color/white"
-                        android:textSize="12sp"
-                        android:textStyle="italic" />
+                        android:layout_weight="1"
+                        android:orientation="vertical">
 
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Selamat datang"
+                            android:textColor="@color/pacu_muted"
+                            android:textSize="11sp" />
+
+                        <TextView
+                            android:id="@+id/tvUsername"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:ellipsize="end"
+                            android:maxLines="1"
+                            android:textColor="@color/pacu_navy"
+                            android:textSize="17sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="1dp"
+                        android:layout_height="28dp"
+                        android:layout_marginStart="8dp"
+                        android:background="@color/pacu_gray" />
+
+                    <FrameLayout
+                        android:layout_width="48dp"
+                        android:layout_height="48dp">
+
+                        <ImageButton
+                            android:id="@+id/btnBell"
+                            android:layout_width="48dp"
+                            android:layout_height="48dp"
+                            android:background="?attr/selectableItemBackgroundBorderless"
+                            android:contentDescription="Notifikasi rekor"
+                            android:src="@drawable/ic_notifications"
+                            android:tint="@color/pacu_navy" />
+
+                        <View
+                            android:id="@+id/dotBell"
+                            android:layout_width="9dp"
+                            android:layout_height="9dp"
+                            android:layout_gravity="top|end"
+                            android:layout_marginTop="11dp"
+                            android:layout_marginEnd="12dp"
+                            android:background="@drawable/bg_circle_yellow"
+                            android:visibility="gone" />
+                    </FrameLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Daily Challenge -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                app:cardBackgroundColor="@android:color/white"
+                app:cardCornerRadius="20dp"
+                app:cardElevation="2dp"
+                app:strokeWidth="0dp">
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="176dp">
+
+                    <!-- Ilustrasi pelari: kontainer berukuran tetap, gambar full-screen di-crop lewat marginTop.
+                         Geser pelari: ubah marginTop (lebih negatif = gambar naik). Ganti gambar: ubah src. -->
+                    <FrameLayout
+                        android:layout_width="150dp"
+                        android:layout_height="168dp"
+                        android:layout_gravity="end|bottom">
+
+                        <ImageView
+                            android:layout_width="150dp"
+                            android:layout_height="333dp"
+                            android:layout_marginTop="-55dp"
+                            android:contentDescription="Ilustrasi pelari"
+                            android:scaleType="fitStart"
+                            android:src="@drawable/bg_run_menu" />
+                    </FrameLayout>
+
+                    <!-- Gradasi putih supaya ilustrasi menyatu dengan area teks -->
+                    <View
+                        android:layout_width="70dp"
+                        android:layout_height="168dp"
+                        android:layout_gravity="end|bottom"
+                        android:layout_marginEnd="80dp"
+                        android:background="@drawable/bg_fade_left" />
+
+                    <!-- Isi kartu -->
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
+                        android:layout_marginEnd="124dp"
                         android:orientation="vertical"
                         android:paddingStart="14dp"
-                        android:paddingTop="8dp"
-                        android:paddingEnd="0dp"
-                        android:paddingBottom="14dp">
+                        android:paddingTop="50dp"
+                        android:paddingBottom="12dp">
 
                         <TextView
                             android:id="@+id/tvChallengeTitle"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:textColor="@color/pacu_navy"
-                            android:textSize="20sp"
+                            android:textSize="18sp"
                             android:textStyle="bold|italic" />
 
                         <TextView
                             android:id="@+id/tvChallengeDesc"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:layout_marginTop="4dp"
-                            android:maxLines="3"
+                            android:layout_marginTop="2dp"
+                            android:maxLines="2"
                             android:textColor="@color/pacu_muted"
                             android:textSize="11sp" />
 
@@ -165,7 +195,7 @@
                             android:id="@+id/chipTarget"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:layout_marginTop="8dp"
+                            android:layout_marginTop="6dp"
                             android:background="@drawable/bg_pill_white_border"
                             android:gravity="center_vertical"
                             android:orientation="horizontal"
@@ -193,207 +223,192 @@
                         <com.google.android.material.button.MaterialButton
                             android:id="@+id/btnStartChallenge"
                             android:layout_width="wrap_content"
-                            android:layout_height="40dp"
-                            android:layout_marginTop="10dp"
+                            android:layout_height="36dp"
+                            android:layout_marginTop="8dp"
                             android:enabled="false"
                             android:insetTop="0dp"
                             android:insetBottom="0dp"
+                            android:letterSpacing="0"
                             android:text="Mulai Tantangan"
+                            android:textAllCaps="false"
                             android:textColor="@color/pacu_navy"
                             android:textSize="12sp"
                             android:textStyle="bold|italic"
                             app:backgroundTint="@color/pacu_yellow"
                             app:cornerRadius="10dp" />
                     </LinearLayout>
-                </LinearLayout>
-            </FrameLayout>
-        </com.google.android.material.card.MaterialCardView>
 
-        <!-- Today Stats -->
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="18dp"
-            android:gravity="center_vertical"
-            android:orientation="horizontal">
-
-            <TextView
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:text="Today Stats"
-                android:textColor="@color/pacu_navy"
-                android:textSize="16sp"
-                android:textStyle="bold|italic" />
-
-            <TextView
-                android:id="@+id/tvStatsAll"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Lihat Semua"
-                android:textColor="@color/pacu_blue"
-                android:textSize="12sp"
-                android:textStyle="italic" />
-        </LinearLayout>
-
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="10dp"
-            android:orientation="horizontal"
-            android:weightSum="3">
-
-            <!-- Jarak & Steps -->
-            <com.google.android.material.card.MaterialCardView
-                android:layout_width="0dp"
-                android:layout_height="match_parent"
-                android:layout_marginEnd="4dp"
-                android:layout_weight="1"
-                app:cardBackgroundColor="#F2FFFFFF"
-                app:cardCornerRadius="14dp"
-                app:cardElevation="2dp"
-                app:strokeWidth="0dp">
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="vertical"
-                    android:padding="10dp">
-
-                    <TextView
+                    <!-- Pita judul: navy penuh lebar + lengkung kuning di kanan -->
+                    <FrameLayout
                         android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:drawableStart="@drawable/ic_location"
-                        android:drawablePadding="4dp"
-                        android:drawableTint="@color/pacu_navy"
-                        android:gravity="center_vertical"
-                        android:maxLines="1"
-                        android:text="Jarak &amp; Steps"
-                        android:textColor="@color/pacu_navy"
-                        android:textSize="9sp" />
+                        android:layout_height="44dp"
+                        android:layout_gravity="top">
 
-                    <TextView
-                        android:id="@+id/tvKm"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_marginTop="6dp"
-                        android:maxLines="1"
-                        android:textColor="@color/pacu_navy"
-                        android:textSize="16sp"
-                        android:textStyle="bold|italic" />
-
-                    <TextView
-                        android:id="@+id/tvSteps"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:maxLines="1"
-                        android:textColor="@color/pacu_muted"
-                        android:textSize="9sp" />
-
-                    <com.example.pacu.SparklineView
-                        android:id="@+id/sparkKm"
-                        android:layout_width="match_parent"
-                        android:layout_height="28dp"
-                        android:layout_marginTop="6dp" />
-                </LinearLayout>
-            </com.google.android.material.card.MaterialCardView>
-
-            <!-- Kalori -->
-            <com.google.android.material.card.MaterialCardView
-                android:layout_width="0dp"
-                android:layout_height="match_parent"
-                android:layout_marginStart="4dp"
-                android:layout_marginEnd="4dp"
-                android:layout_weight="1"
-                app:cardBackgroundColor="#F2FFFFFF"
-                app:cardCornerRadius="14dp"
-                app:cardElevation="2dp"
-                app:strokeWidth="0dp">
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="vertical"
-                    android:padding="10dp">
-
-                    <TextView
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:drawableStart="@drawable/ic_fire"
-                        android:drawablePadding="4dp"
-                        android:drawableTint="@color/pacu_navy"
-                        android:gravity="center_vertical"
-                        android:maxLines="1"
-                        android:text="Kalori"
-                        android:textColor="@color/pacu_navy"
-                        android:textSize="9sp" />
-
-                    <TextView
-                        android:id="@+id/tvKcal"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_marginTop="6dp"
-                        android:maxLines="1"
-                        android:textColor="@color/pacu_navy"
-                        android:textSize="16sp"
-                        android:textStyle="bold|italic" />
-
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:maxLines="1"
-                        android:text="hari ini"
-                        android:textColor="@color/pacu_muted"
-                        android:textSize="9sp" />
-
-                    <com.example.pacu.MiniBarsView
-                        android:id="@+id/barsKcal"
-                        android:layout_width="match_parent"
-                        android:layout_height="28dp"
-                        android:layout_marginTop="6dp" />
-                </LinearLayout>
-            </com.google.android.material.card.MaterialCardView>
-
-            <!-- Average Pace -->
-            <com.google.android.material.card.MaterialCardView
-                android:layout_width="0dp"
-                android:layout_height="match_parent"
-                android:layout_marginStart="4dp"
-                android:layout_weight="1"
-                app:cardBackgroundColor="#F2FFFFFF"
-                app:cardCornerRadius="14dp"
-                app:cardElevation="2dp"
-                app:strokeWidth="0dp">
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="vertical"
-                    android:padding="10dp">
-
-                    <TextView
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:drawableStart="@drawable/ic_timer"
-                        android:drawablePadding="4dp"
-                        android:drawableTint="@color/pacu_navy"
-                        android:gravity="center_vertical"
-                        android:maxLines="1"
-                        android:text="Average Pace"
-                        android:textColor="@color/pacu_navy"
-                        android:textSize="9sp" />
-
-                    <LinearLayout
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_marginTop="6dp"
-                        android:gravity="bottom"
-                        android:orientation="horizontal">
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:importantForAccessibility="no"
+                            android:scaleType="fitXY"
+                            android:src="@drawable/ic_challenge_banner" />
 
                         <TextView
-                            android:id="@+id/tvPace"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
+                            android:layout_gravity="start|center_vertical"
+                            android:layout_marginBottom="6dp"
+                            android:paddingStart="14dp"
+                            android:text="Daily Challenge"
+                            android:textColor="@android:color/white"
+                            android:textSize="15sp"
+                            android:textStyle="bold|italic" />
+                    </FrameLayout>
+                </FrameLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Today Stats -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Today Stats"
+                    android:textColor="@color/pacu_navy"
+                    android:textSize="16sp"
+                    android:textStyle="bold|italic" />
+
+                <TextView
+                    android:id="@+id/tvStatsAll"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Lihat Semua"
+                    android:textColor="@color/pacu_blue"
+                    android:textSize="12sp"
+                    android:textStyle="italic" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal"
+                android:weightSum="3">
+
+                <!-- Jarak & Steps -->
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginEnd="4dp"
+                    android:layout_weight="1"
+                    app:cardBackgroundColor="@android:color/white"
+                    app:cardCornerRadius="14dp"
+                    app:cardElevation="2dp"
+                    app:strokeWidth="0dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="10dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+                            <ImageView
+                                android:layout_width="14dp"
+                                android:layout_height="14dp"
+                                android:src="@drawable/ic_location"
+                                android:tint="@color/pacu_navy" />
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:layout_marginStart="4dp"
+                                android:gravity="center_vertical"
+                                android:maxLines="1"
+                                android:text="Jarak &amp; Steps"
+                                android:textColor="@color/pacu_navy"
+                                android:textSize="9sp" />
+                        </LinearLayout>
+
+                        <TextView
+                            android:id="@+id/tvKm"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="6dp"
+                            android:maxLines="1"
+                            android:textColor="@color/pacu_navy"
+                            android:textSize="16sp"
+                            android:textStyle="bold|italic" />
+
+                        <TextView
+                            android:id="@+id/tvSteps"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:maxLines="1"
+                            android:textColor="@color/pacu_muted"
+                            android:textSize="9sp" />
+
+                        <com.example.pacu.SparklineView
+                            android:id="@+id/sparkKm"
+                            android:layout_width="match_parent"
+                            android:layout_height="28dp"
+                            android:layout_marginTop="6dp" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Kalori -->
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:layout_weight="1"
+                    app:cardBackgroundColor="@android:color/white"
+                    app:cardCornerRadius="14dp"
+                    app:cardElevation="2dp"
+                    app:strokeWidth="0dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="10dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+                            <ImageView
+                                android:layout_width="14dp"
+                                android:layout_height="14dp"
+                                android:src="@drawable/ic_fire"
+                                android:tint="@color/pacu_navy" />
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:layout_marginStart="4dp"
+                                android:gravity="center_vertical"
+                                android:maxLines="1"
+                                android:text="Kalori"
+                                android:textColor="@color/pacu_navy"
+                                android:textSize="9sp" />
+                        </LinearLayout>
+
+                        <TextView
+                            android:id="@+id/tvKcal"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="6dp"
                             android:maxLines="1"
                             android:textColor="@color/pacu_navy"
                             android:textSize="16sp"
@@ -402,177 +417,264 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:layout_marginStart="2dp"
-                            android:text="/km"
+                            android:maxLines="1"
+                            android:text="hari ini"
                             android:textColor="@color/pacu_muted"
                             android:textSize="9sp" />
+
+                        <com.example.pacu.MiniBarsView
+                            android:id="@+id/barsKcal"
+                            android:layout_width="match_parent"
+                            android:layout_height="28dp"
+                            android:layout_marginTop="6dp" />
                     </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
 
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text=" "
-                        android:textSize="9sp" />
+                <!-- Average Pace -->
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="4dp"
+                    android:layout_weight="1"
+                    app:cardBackgroundColor="@android:color/white"
+                    app:cardCornerRadius="14dp"
+                    app:cardElevation="2dp"
+                    app:strokeWidth="0dp">
 
-                    <com.example.pacu.SparklineView
-                        android:id="@+id/sparkPace"
+                    <LinearLayout
                         android:layout_width="match_parent"
-                        android:layout_height="28dp"
-                        android:layout_marginTop="6dp" />
-                </LinearLayout>
-            </com.google.android.material.card.MaterialCardView>
-        </LinearLayout>
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="10dp">
 
-        <TextView
-            android:id="@+id/tvTodayEmpty"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:text="Belum ada aktivitas hari ini. Yuk mulai lari!"
-            android:textColor="@color/pacu_muted"
-            android:textSize="12sp"
-            android:visibility="gone" />
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+                            <ImageView
+                                android:layout_width="14dp"
+                                android:layout_height="14dp"
+                                android:src="@drawable/ic_timer"
+                                android:tint="@color/pacu_navy" />
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:layout_marginStart="4dp"
+                                android:gravity="center_vertical"
+                                android:maxLines="1"
+                                android:text="Average Pace"
+                                android:textColor="@color/pacu_navy"
+                                android:textSize="9sp" />
+                        </LinearLayout>
 
-        <!-- Recent Activities -->
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="18dp"
-            android:gravity="center_vertical"
-            android:orientation="horizontal">
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="6dp"
+                            android:gravity="bottom"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:id="@+id/tvPace"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:maxLines="1"
+                                android:textColor="@color/pacu_navy"
+                                android:textSize="16sp"
+                                android:textStyle="bold|italic" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="2dp"
+                                android:text="/km"
+                                android:textColor="@color/pacu_muted"
+                                android:textSize="9sp" />
+                        </LinearLayout>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text=" "
+                            android:textSize="9sp" />
+
+                        <com.example.pacu.SparklineView
+                            android:id="@+id/sparkPace"
+                            android:layout_width="match_parent"
+                            android:layout_height="28dp"
+                            android:layout_marginTop="6dp" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
 
             <TextView
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:text="Recent Activities"
-                android:textColor="@color/pacu_navy"
-                android:textSize="16sp"
-                android:textStyle="bold|italic" />
-
-            <TextView
-                android:id="@+id/tvActivitiesAll"
+                android:id="@+id/tvTodayEmpty"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Lihat Semua"
-                android:textColor="@color/pacu_blue"
+                android:layout_marginTop="8dp"
+                android:text="Belum ada aktivitas hari ini. Yuk mulai lari!"
+                android:textColor="@color/pacu_muted"
                 android:textSize="12sp"
-                android:textStyle="italic" />
-        </LinearLayout>
+                android:visibility="gone" />
 
-        <!-- State kosong: belum ada recent activities -->
-        <com.google.android.material.card.MaterialCardView
-            android:id="@+id/emptyRecent"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="10dp"
-            android:visibility="gone"
-            app:cardBackgroundColor="#F2FFFFFF"
-            app:cardCornerRadius="16dp"
-            app:cardElevation="2dp"
-            app:strokeWidth="0dp">
-
+            <!-- Recent Activities -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:gravity="center_horizontal"
-                android:orientation="vertical"
-                android:padding="24dp">
-
-                <ImageView
-                    android:layout_width="48dp"
-                    android:layout_height="48dp"
-                    android:src="@drawable/ic_run"
-                    android:tint="@color/pacu_yellow" />
+                android:layout_marginTop="18dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
 
                 <TextView
-                    android:layout_width="wrap_content"
+                    android:layout_width="0dp"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
-                    android:text="Belum ada aktivitas minggu ini"
+                    android:layout_weight="1"
+                    android:text="Recent Activities"
                     android:textColor="@color/pacu_navy"
-                    android:textStyle="bold" />
+                    android:textSize="16sp"
+                    android:textStyle="bold|italic" />
 
                 <TextView
+                    android:id="@+id/tvActivitiesAll"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="4dp"
-                    android:gravity="center"
-                    android:text="Mulai lari pertamamu dan ringkasan mingguanmu akan muncul di sini."
-                    android:textColor="@color/pacu_muted"
-                    android:textSize="12sp" />
-
-                <com.google.android.material.button.MaterialButton
-                    android:id="@+id/btnEmptyStart"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="12dp"
-                    android:text="Mulai Lari"
-                    android:textColor="@android:color/white"
-                    app:backgroundTint="@color/pacu_navy"
-                    app:cornerRadius="50dp" />
+                    android:text="Lihat Semua"
+                    android:textColor="@color/pacu_blue"
+                    android:textSize="12sp"
+                    android:textStyle="italic" />
             </LinearLayout>
-        </com.google.android.material.card.MaterialCardView>
 
-        <!-- Ada aktivitas -->
-        <LinearLayout
-            android:id="@+id/recentContainer"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="10dp"
-            android:orientation="vertical"
-            android:visibility="gone">
-
+            <!-- State kosong: belum ada recent activities -->
             <com.google.android.material.card.MaterialCardView
+                android:id="@+id/emptyRecent"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                app:cardBackgroundColor="#F2FFFFFF"
+                android:layout_marginTop="10dp"
+                android:visibility="gone"
+                app:cardBackgroundColor="@android:color/white"
                 app:cardCornerRadius="16dp"
                 app:cardElevation="2dp"
                 app:strokeWidth="0dp">
 
-                <FrameLayout
+                <LinearLayout
                     android:layout_width="match_parent"
-                    android:layout_height="84dp">
+                    android:layout_height="wrap_content"
+                    android:gravity="center_horizontal"
+                    android:orientation="vertical"
+                    android:padding="24dp">
 
-                    <ImageView
-                        android:layout_width="match_parent"
-                        android:layout_height="match_parent"
-                        android:alpha="0.9"
-                        android:scaleType="centerCrop"
-                        android:src="@drawable/mock_route" />
+                    <com.google.android.material.card.MaterialCardView
+                        android:layout_width="120dp"
+                        android:layout_height="120dp"
+                        app:cardCornerRadius="60dp"
+                        app:cardElevation="0dp"
+                        app:strokeWidth="0dp">
 
-                    <LinearLayout
+                        <FrameLayout
+                            android:layout_width="120dp"
+                            android:layout_height="120dp">
+
+                            <ImageView
+                                android:layout_width="120dp"
+                                android:layout_height="267dp"
+                                android:layout_marginTop="-58dp"
+                                android:contentDescription="Ilustrasi pelari"
+                                android:scaleType="fitStart"
+                                android:src="@drawable/bg_run_menu" />
+                        </FrameLayout>
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <TextView
                         android:layout_width="wrap_content"
-                        android:layout_height="match_parent"
-                        android:gravity="center_vertical"
-                        android:orientation="vertical"
-                        android:paddingStart="16dp">
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="Belum ada aktivitas minggu ini"
+                        android:textColor="@color/pacu_navy"
+                        android:textStyle="bold" />
 
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="Aktivitas Minggu Ini"
-                            android:textColor="@color/pacu_navy"
-                            android:textSize="14sp"
-                            android:textStyle="bold|italic" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:gravity="center"
+                        android:text="Mulai lari pertamamu dan ringkasan mingguanmu akan muncul di sini."
+                        android:textColor="@color/pacu_muted"
+                        android:textSize="12sp" />
 
-                        <TextView
-                            android:id="@+id/tvWeekSub"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:layout_marginTop="2dp"
-                            android:textColor="@color/pacu_muted"
-                            android:textSize="11sp" />
-                    </LinearLayout>
-                </FrameLayout>
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnEmptyStart"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:letterSpacing="0"
+                        android:text="Mulai Lari"
+                        android:textAllCaps="false"
+                        android:textColor="@android:color/white"
+                        app:backgroundTint="@color/pacu_navy"
+                        app:cornerRadius="50dp" />
+                </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
 
+            <!-- Ada aktivitas -->
             <LinearLayout
-                android:id="@+id/llRecentRows"
+                android:id="@+id/recentContainer"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="vertical" />
+                android:layout_marginTop="10dp"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:cardBackgroundColor="@android:color/white"
+                    app:cardCornerRadius="16dp"
+                    app:cardElevation="2dp"
+                    app:strokeWidth="0dp">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="72dp">
+
+                        <com.example.pacu.RouteThumbView
+                            android:id="@+id/routeWeek"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent" />
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:gravity="center_vertical"
+                            android:orientation="vertical"
+                            android:paddingStart="16dp">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Aktivitas Minggu Ini"
+                                android:textColor="@color/pacu_navy"
+                                android:textSize="14sp"
+                                android:textStyle="bold|italic" />
+
+                            <TextView
+                                android:id="@+id/tvWeekSub"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="2dp"
+                                android:textColor="@color/pacu_muted"
+                                android:textSize="11sp" />
+                        </LinearLayout>
+                    </FrameLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <LinearLayout
+                    android:id="@+id/llRecentRows"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical" />
+            </LinearLayout>
         </LinearLayout>
-    </LinearLayout>
-</ScrollView>
+    </ScrollView>
+</FrameLayout>

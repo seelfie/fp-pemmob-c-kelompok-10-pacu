@@ -27,6 +27,7 @@ drawable bg_circle_gray
 drawable bg_circle_soft
 drawable bg_circle_yellow
 drawable bg_daftar_masuk
+drawable bg_fade_left
 drawable bg_form_daftar_masuk
 drawable bg_panel_run
 drawable bg_pill_light
@@ -50,6 +51,7 @@ drawable ic_arrow_forward
 drawable ic_auto_awesome
 drawable ic_avatar_default
 drawable ic_bolt
+drawable ic_challenge_banner
 drawable ic_chart
 drawable ic_dashboard
 drawable ic_delete
@@ -81,6 +83,7 @@ drawable ic_rotate_right
 drawable ic_run
 drawable ic_search
 drawable ic_share
+drawable ic_tag_swoosh
 drawable ic_timer
 drawable ic_trending_up
 drawable ic_weight
@@ -175,6 +178,8 @@ id pager
 id panelWrap
 id recentContainer
 id route
+id routeThumb
+id routeWeek
 id rowFeeling
 id rowMapType
 id rowMedia
