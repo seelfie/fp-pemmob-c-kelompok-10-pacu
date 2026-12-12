@@ -12,19 +12,15 @@ import androidx.fragment.app.Fragment;
 import androidx.recyclerview.widget.LinearLayoutManager;
 
 import com.example.pacu.databinding.FragmentProfileBinding;
-import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import com.google.firebase.auth.FirebaseAuth;
 import com.google.firebase.firestore.FirebaseFirestore;
 
-import java.util.ArrayList;
-import java.util.List;
 
 public class ProfileFragment extends Fragment {
 
     private FragmentProfileBinding b;
     private RunAdapter adapter;
     private String uid;
-    private List<RunEntity> current = new ArrayList<>();
 
     @Nullable @Override
     public View onCreateView(@NonNull LayoutInflater inflater, @Nullable ViewGroup container, @Nullable Bundle s) {
@@ -45,18 +41,12 @@ public class ProfileFragment extends Fragment {
         b.rv.setAdapter(adapter);
 
         AppDatabase.get(requireContext()).runDao().observeAll(uid).observe(getViewLifecycleOwner(), list -> {
-            current = list;
             adapter.submit(list);
             b.tvCount.setText(list.size() + " Aktivitas");
             b.tvEmpty.setVisibility(list.isEmpty() ? View.VISIBLE : View.GONE);
         });
 
         b.btnEdit.setOnClickListener(v -> startActivity(new Intent(requireContext(), EditProfileActivity.class)));
-        b.btnAi.setOnClickListener(v -> new MaterialAlertDialogBuilder(requireContext())
-                .setTitle("Rekomendasi AI")
-                .setMessage("Fitur AI akan dihubungkan nanti.\n\nRingkasan 30 hari terakhir yang akan dikirim ke AI:\n\n"
-                        + AiRecommender.summary(current))
-                .setPositiveButton("OK", null).show());
         return b.getRoot();
     }
 

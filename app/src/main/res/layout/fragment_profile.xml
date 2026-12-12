@@ -14,15 +14,10 @@
     </LinearLayout>
     <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="16dp" android:gravity="center_vertical">
         <com.google.android.material.button.MaterialButton android:id="@+id/btnEdit" style="@style/Widget.PACU.Button.Outline"
-            android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:layout_marginEnd="8dp"
+            android:layout_width="match_parent" android:layout_height="48dp"
             android:minHeight="0dp" android:paddingHorizontal="8dp" android:textSize="13sp" android:maxLines="1" android:ellipsize="end"
             app:icon="@drawable/ic_edit" app:iconSize="16dp" app:iconPadding="6dp" app:iconGravity="textStart" app:iconTint="@color/pacu_navy"
             android:text="Edit Profil"/>
-        <com.google.android.material.button.MaterialButton android:id="@+id/btnAi" style="@style/Widget.PACU.Button"
-            android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1"
-            android:minHeight="0dp" android:paddingHorizontal="8dp" android:textSize="13sp" android:maxLines="1" android:ellipsize="end"
-            app:icon="@drawable/ic_auto_awesome" app:iconSize="16dp" app:iconPadding="6dp" app:iconGravity="textStart" app:iconTint="@color/white"
-            android:text="Rekomendasi AI"/>
     </LinearLayout>
     <TextView style="@style/Tx.Value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="Log Aktivitas" android:textSize="16sp"/>
     <TextView android:id="@+id/tvEmpty" style="@style/Tx.Body" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:padding="32dp"

@@ -29,6 +29,9 @@ import java.util.concurrent.Executor;
 public class DailyChallengeGenerator {
 
     public interface Callback { void onResult(DailyChallenge challenge); }
+    public interface RecommendationCallback {
+        void onResult(String recommendation, boolean generatedByAi);
+    }
 
     private final SharedPreferences prefs;
     private final Executor mainExecutor;
@@ -69,6 +72,54 @@ public class DailyChallengeGenerator {
         } catch (Exception e) {
             cb.onResult(fallback());
         }
+    }
+
+    /** Menghasilkan rencana latihan mingguan memakai model Gemini yang sama dengan tantangan harian. */
+    public void getRecommendation(String runSummary, RecommendationCallback cb) {
+        String today = LocalDate.now().toString();
+        String cacheKey = "recommendation_" + today + "_" + Integer.toHexString(runSummary.hashCode());
+        String cached = prefs.getString(cacheKey, null);
+        if (cached != null) { cb.onResult(cached, true); return; }
+
+        try {
+            if (model == null) {
+                GenerativeModel gm = FirebaseAI.getInstance(GenerativeBackend.googleAI())
+                        .generativeModel("gemini-2.5-flash");
+                model = GenerativeModelFutures.from(gm);
+            }
+            String promptText = "Kamu pelatih lari untuk aplikasi PACU. Buat rekomendasi latihan satu minggu "
+                    + "dalam Bahasa Indonesia berdasarkan ringkasan jarak dan pace lari 30 hari ini:\n" + runSummary + "\n\n"
+                    + "Ikuti aturan wajib ini: hitung jarak mingguan dari data sebulan. Jika di bawah 5 km, sarankan target total 5 km minggu ini; "
+                    + "untuk target selanjutnya gunakan kelipatan 5 km berikutnya (10, 15, 20, 25, dan seterusnya), dibagi ke beberapa sesi. "
+                    + "Jika pace rata-rata 8 menit/km, sarankan target 7 menit/km; jika 7, sarankan 6, dan turunkan target satu menit secara bertahap. "
+                    + "Jika jeda antaraktivitas lebih dari 7 hari, sarankan jadwal lari rutin untuk meningkatkan konsistensi. "
+                    + "Jika salah satu lari mencapai minimal 5 km dan pace rata-rata di bawah 6 menit/km, sarankan mencoba Trail Run. "
+                    + "Hanya sebutkan saran yang sesuai data, jangan mengarang. Jawab dalam Bahasa Indonesia dengan poin singkat dan ramah.";
+            Content prompt = new Content.Builder().addText(promptText).build();
+            ListenableFuture<GenerateContentResponse> future = model.generateContent(prompt);
+            Futures.addCallback(future, new FutureCallback<GenerateContentResponse>() {
+                @Override public void onSuccess(GenerateContentResponse result) {
+                    String text = result.getText();
+                    if (text == null || text.trim().isEmpty()) {
+                        cb.onResult(recommendationFallback(runSummary), false);
+                    } else {
+                        String recommendation = text.trim();
+                        prefs.edit().putString(cacheKey, recommendation).apply();
+                        cb.onResult(recommendation, true);
+                    }
+                }
+                @Override public void onFailure(@NonNull Throwable t) {
+                    cb.onResult(recommendationFallback(runSummary), false);
+                }
+            }, mainExecutor);
+        } catch (Exception e) {
+            cb.onResult(recommendationFallback(runSummary), false);
+        }
+    }
+
+    private String recommendationFallback(String runSummary) {
+        int planStart = runSummary.lastIndexOf("Saran untuk minggu ini:");
+        return planStart >= 0 ? runSummary.substring(planStart) : "• Mulai dengan lari santai dan tingkatkan jarak secara bertahap.";
     }
 
     private String buildPrompt(String summary) {
